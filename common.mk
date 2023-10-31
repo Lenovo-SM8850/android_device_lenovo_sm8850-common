@@ -328,6 +328,9 @@ PRODUCT_PACKAGES += \
     android.hidl.token@1.0.vendor \
     hwservicemanager
 
+# HWUI
+TARGET_USES_VULKAN := true
+
 # Init
 PRODUCT_PACKAGES += \
     charger_fstab.qcom \
