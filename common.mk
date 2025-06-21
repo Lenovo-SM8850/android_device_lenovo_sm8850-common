@@ -82,6 +82,8 @@ PRODUCT_PACKAGES += \
     vendor_vm-system_mountpoint
 
 # Recovery
+$(call soong_config_set_bool,recovery,target_recovery_uses_qti_drm,true)
+
 PRODUCT_PACKAGES += \
     init.recovery.qcom.rc
 
