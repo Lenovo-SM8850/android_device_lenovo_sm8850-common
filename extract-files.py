@@ -41,6 +41,10 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/media_codecs_canoe_sku1_vendor.xml': blob_fixup()
         .regex_replace('\\s*<Include href="media_codecs_dolby_audio\\.xml"\\s*/>', '')
         .regex_replace('\\s*<MediaCodec\\b[^>]*(?:name="[^"]*(?:dolby|\\.dv\\.)[^"]*"|type="video/dolby-vision")[^>]*>[\\s\\S]*?</MediaCodec>', ''),
+    'vendor/bin/init.qti.kernel.debug-alor.sh': blob_fixup()
+        .regex_replace(r'echo 4 > \$DCC_PATH/curr_list', 'echo 6 > $DCC_PATH/curr_list'),
+    'vendor/etc/seccomp_policy/qsap_qapeservice.policy': blob_fixup()
+        .add_line_if_missing('lseek: 1'),
     (
         'vendor/bin/hw/vendor.qti.media.c2audio@1.0-service',
         'vendor/bin/hw/vendor.qti.media.c2@1.0-service',
@@ -72,10 +76,10 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/vendor.qti.hardware.vibratorOL.impl-lenovo.so': blob_fixup()
         .replace_needed('libqtivibratoreffect.so', 'libqtivibratoreffect-lenovo.so')
         .replace_needed('libqtivibratoreffectoffload.so', 'libqtivibratoreffectoffload-lenovo.so'),
-    'vendor/bin/init.qti.kernel.debug-alor.sh': blob_fixup()
-        .regex_replace(r'echo 4 > \$DCC_PATH/curr_list', 'echo 6 > $DCC_PATH/curr_list'),
     'vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so': blob_fixup()
         .replace_needed('android.hardware.graphics.allocator-V1-ndk.so', 'android.hardware.graphics.allocator-V2-ndk.so'),
+    'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
+        .add_line_if_missing('lseek: 1'),
 }  # fmt: skip
 
 
