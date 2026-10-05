@@ -489,6 +489,7 @@ PRODUCT_PACKAGES += \
     DolbyVisionServiceResOverlayCommon \
     FrameworksResOverlayCommon \
     FrameworksResTargetCommon \
+    LunarisDolbyResOverlayCommon \
     SettingsProviderResOverlayCommon \
     SettingsResOverlayCommon \
     SystemUIResOverlayCommon \
