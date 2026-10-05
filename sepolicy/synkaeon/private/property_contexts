@@ -1,0 +1,2 @@
+sys.lenovo.memc. u:object_r:lenovo_memc_prop:s0 prefix bool
+sys.lenovo.video_motion.uid. u:object_r:lenovo_memc_uid_prop:s0 prefix bool
