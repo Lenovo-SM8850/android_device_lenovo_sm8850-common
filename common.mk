@@ -165,6 +165,13 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.midi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.midi.xml \
     vendor/qcom/opensource/vibrator/aidl/HapticsPolicy.xml:$(TARGET_COPY_OUT_VENDOR)/etc/HapticsPolicy.xml
 
+$(call soong_config_set,qtiaudio,extra_device_virtuals,4)
+# Stock PAL has no extra output devices, so its input devices start at 28.
+$(call soong_config_set,qtiaudio,extra_in_devices,1)
+$(call soong_config_set_bool,qtiaudio,no_stream_mixer_event_callback,true)
+# Stock SpeakerProtection is 8 bytes larger than the source declaration.
+$(call soong_config_set,qtiaudio,speaker_protection_extra_tail_bytes,8)
+
 # Bluetooth
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl \
