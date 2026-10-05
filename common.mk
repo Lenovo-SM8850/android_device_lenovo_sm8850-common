@@ -44,12 +44,35 @@ PRODUCT_PACKAGES += \
 PRODUCT_BUILD_DEBUG_BOOT_IMAGE := false
 PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
 
+# CNE
+PRODUCT_PACKAGES += \
+    libvndfwk_detect_jni.qti_vendor
+
+# Compatibility libraries
+PRODUCT_PACKAGES += \
+    android.hardware.security.keymint-V4-ndk.vendor \
+    android.hardware.security.sharedsecret-V2-ndk.vendor \
+    libaudioutils_shim \
+    libbluetooth_audio_session_aidl_shim \
+    libcodec2_aidl_noisurface.vendor \
+    libcodec2_shim \
+    libkeymaster_messages.vendor \
+    libtinyxml2-v36
+
 # Enforce generic ramdisk allow list
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
 # Fastboot
 PRODUCT_PACKAGES += \
     android.hardware.fastboot-service.example_recovery
+
+# HIDL
+PRODUCT_PACKAGES += \
+    android.hidl.allocator@1.0-service \
+    android.hidl.memory@1.0-impl \
+    android.hidl.token@1.0-utils.vendor \
+    android.hidl.token@1.0.vendor \
+    hwservicemanager
 
 # Init
 PRODUCT_PACKAGES += \
@@ -125,6 +148,10 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_SOONG_NAMESPACES += \
     vendor/qcom/opensource/usb/etc
+
+# Vendor service manager
+PRODUCT_PACKAGES += \
+    vndservicemanager
 
 # VINTF
 DEVICE_MANIFEST_FILE := $(LENOVO_DEVICE_MANIFEST_FILES) $(LOCAL_PATH)/vintf/manifest_canoe.xml
