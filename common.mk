@@ -128,3 +128,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Virtualization service
 $(call inherit-product, packages/modules/Virtualization/build/apex/product_packages.mk)
+
+# Inherit from the proprietary files makefile.
+$(call inherit-product, vendor/lenovo/sm8850-common/sm8850-common-vendor.mk)
