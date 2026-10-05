@@ -41,6 +41,8 @@ PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
 # Partitions
+PRODUCT_BUILD_PVMFW_IMAGE := true
+
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 PRODUCT_PACKAGES += \
@@ -68,3 +70,6 @@ PRODUCT_PACKAGES += \
     update_engine \
     update_engine_sideload \
     update_verifier
+
+# Virtualization service
+$(call inherit-product, packages/modules/Virtualization/build/apex/product_packages.mk)
