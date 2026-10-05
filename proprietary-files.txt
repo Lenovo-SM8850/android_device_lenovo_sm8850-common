@@ -249,6 +249,7 @@ vendor/lib/rfsa/adsp/libmlawbpostproc_dsp_skel.so
 vendor/lib64/rfs/dsp/libDLDPP_skel.so
 vendor/lib64/rfs/dsp/libHexlpQnnHtp.so
 vendor/lib64/rfs/dsp/libHexlpQnnSystem.so
+vendor/lib64/rfs/dsp/libVppFrcQnnHtp.so
 vendor/lib64/rfs/dsp/libapn_dsp_skel.so
 vendor/lib64/rfs/dsp/libbitml_nsp_81na_skel.so
 vendor/lib64/rfs/dsp/libbitml_nsp_skel.so
@@ -1085,6 +1086,7 @@ vendor/lib64/libmmrtpdecoder_vendor.so
 vendor/lib64/libmmrtpencoder_vendor.so
 vendor/lib64/libmpbase.so
 vendor/lib64/libnspextensioncopyservice.so
+vendor/lib64/libnspextensionfrcservice.so
 vendor/lib64/libnspextensiongenericqnnservice.so
 vendor/lib64/libnspextensionsuperresolutionservice.so
 vendor/lib64/libnspframework.so
