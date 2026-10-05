@@ -173,6 +173,11 @@ $(call soong_config_set_bool,qtiaudio,no_stream_mixer_event_callback,true)
 $(call soong_config_set,qtiaudio,speaker_protection_extra_tail_bytes,8)
 
 # Bluetooth
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.bluetooth.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth.xml \
+    frameworks/native/data/etc/android.hardware.bluetooth_le.channel_sounding.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth_le.channel_sounding.xml \
+    frameworks/native/data/etc/android.hardware.bluetooth_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth_le.xml
+
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl \
     android.hardware.bluetooth.audio@2.0-impl \
@@ -471,7 +476,31 @@ $(call inherit-product, packages/modules/Virtualization/build/apex/product_packa
 
 # WiFi
 PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.wifi.direct.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.direct.xml \
+    frameworks/native/data/etc/android.hardware.wifi.passpoint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.passpoint.xml \
+    frameworks/native/data/etc/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml \
     frameworks/native/data/etc/android.software.ipsec_tunnels.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.ipsec_tunnels.xml
+
+PRODUCT_PACKAGES += \
+    android.hardware.wifi-V3-ndk.vendor \
+    android.hardware.wifi-service \
+    android.hardware.wifi.supplicant-V4-ndk.vendor \
+    hostapd \
+    libwifi-hal-ctrl \
+    libwifi-hal-qcom \
+    vendor.qti.hardware.wifi.supplicant-V1-ndk.vendor \
+    wpa_supplicant \
+    wpa_supplicant.conf
+
+# WiFi firmware symlinks
+PRODUCT_PACKAGES += \
+    firmware_wlan_kiwi_v2_WCNSS_qcom_cfg.ini_symlink \
+    firmware_wlan_kiwi_v2_mac.bin_symlink \
+    firmware_wlan_peach_v2_WCNSS_qcom_cfg.ini_symlink \
+    firmware_wlan_peach_v2_mac.bin_symlink \
+    firmware_wlan_wcn7750_WCNSS_qcom_cfg.ini_symlink \
+    firmware_wlan_wcn7750_mac.bin_symlink \
+    firmware_wlanmdsp.otaupdate_symlink
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/lenovo/sm8850-common/sm8850-common-vendor.mk)
