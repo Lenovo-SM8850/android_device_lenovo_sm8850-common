@@ -42,6 +42,8 @@ TARGET_BOOTLOADER_BOARD_NAME := canoe
 # DTB
 # Header v4: the dtb goes to vendor_boot; boot.img has no dtb.
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_KERNEL_SEPARATED_DTBO := true
+TARGET_NEEDS_DTBOIMAGE := true
 
 # Init Boot
 BOARD_INIT_BOOT_HEADER_VERSION := 4
@@ -65,6 +67,28 @@ BOARD_BOOTCONFIG := \
     androidboot.hypervisor.version=gunyah \
     androidboot.vendor.qspa=true \
     androidboot.serialconsole=0
+
+BOARD_USES_GENERIC_KERNEL_IMAGE := true
+TARGET_KERNEL_PLATFORM_TARGET := canoe_perf
+TARGET_KERNEL_VERSION := 6.12
+TARGET_KERNEL_SOURCE := vendor/lenovo/sm8850
+TARGET_KERNEL_UNSAFE_DDK_HEADERS := true
+BOARD_DO_NOT_STRIP_RECOVERY_MODULES := true
+BOARD_DO_NOT_STRIP_VENDOR_RAMDISK_MODULES := true
+BOARD_DO_NOT_STRIP_VENDOR_MODULES := true
+
+# Kernel modules
+lenovo-insert-kernel-modules-before = $(strip $(subst $(space)$(2)$(space),$(space)$(3) $(2)$(space),$(space)$(1)$(space)))
+
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell sed '/^\#/d' $(COMMON_PATH)/modules.load.vendor_boot))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell sed '/^\#/d' $(COMMON_PATH)/modules.load.recovery))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(COMMON_PATH)/modules.blocklist
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell sed '/^\#/d' $(COMMON_PATH)/modules.load))
+BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(COMMON_PATH)/modules.blocklist
+BOARD_RECOVERY_KERNEL_MODULES_LOAD = $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD)
+BOOT_KERNEL_MODULES += $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD)
+# The dedicated recovery image also needs the selected touch modules.
+RECOVERY_KERNEL_MODULES = $(BOOT_KERNEL_MODULES)
 
 # Metadata
 BOARD_USES_METADATA_PARTITION := true
