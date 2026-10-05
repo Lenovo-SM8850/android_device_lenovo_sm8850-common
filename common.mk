@@ -416,6 +416,7 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayCommon \
     FrameworksResTargetCommon \
     SettingsProviderResOverlayCommon \
+    TetheringResOverlayCommon \
     WifiResOverlayCommon \
     WifiResTargetCommon
 
