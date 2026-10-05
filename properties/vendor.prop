@@ -51,7 +51,7 @@ ro.vendor.bluetooth.btconfigstore=false
 ro.vendor.qcom.bluetooth.nl_xdump.supported=true
 
 # Camera
-persist.vendor.camera.privapp.list=org.codeaurora.snapcam
+persist.vendor.camera.privapp.list=org.lineageos.aperture,org.codeaurora.snapcam
 
 # Chipset
 ro.soc.manufacturer=QTI
