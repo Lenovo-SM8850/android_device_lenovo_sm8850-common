@@ -126,6 +126,14 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     vendor/qcom/opensource/usb/etc
 
+# VINTF
+DEVICE_MANIFEST_FILE := $(LENOVO_DEVICE_MANIFEST_FILES) $(LOCAL_PATH)/vintf/manifest_canoe.xml
+
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
+    hardware/lenovo/vintf/device_framework_matrix.xml
+DEVICE_MATRIX_FILE := device/lenovo/sm8850-common/vintf/compatibility_matrix.xml
+
 # Virtualization service
 $(call inherit-product, packages/modules/Virtualization/build/apex/product_packages.mk)
 
