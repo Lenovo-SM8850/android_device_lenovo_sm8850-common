@@ -440,6 +440,7 @@ PRODUCT_PACKAGES += \
     FrameworksResTargetCommon \
     SettingsProviderResOverlayCommon \
     SettingsResOverlayCommon \
+    SystemUIResOverlayCommon \
     SystemUIResTargetCommon \
     TetheringResOverlayCommon \
     WifiResOverlayCommon \
