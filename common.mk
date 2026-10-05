@@ -310,6 +310,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.mapper@1.0.vendor \
     vendor.qti.hardware.display.mapper@1.1.vendor
 
+# Health
+PRODUCT_PACKAGES += \
+    android.hardware.health-V4-ndk.vendor \
+    android.hardware.health-service.lenovo \
+    android.hardware.health-service.qti_recovery
+
 # HIDL
 PRODUCT_PACKAGES += \
     android.hidl.allocator@1.0-service \
@@ -357,6 +363,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.xml \
     rkp_factory_extraction_tool
+
+# Lineage Health
+PRODUCT_PACKAGES += \
+    vendor.lineage.health-service.default
 
 # LiveDisplay
 PRODUCT_PACKAGES += \
