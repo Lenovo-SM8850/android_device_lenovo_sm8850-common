@@ -249,6 +249,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.demura-service \
     vendor.qti.hardware.display.snapalloc-impl
 
+# Dolby
+$(call inherit-product, hardware/lenovo/dolby/dolby.mk)
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
@@ -420,6 +423,7 @@ PRODUCT_PACKAGES += \
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 
 PRODUCT_PACKAGES += \
+    DolbyVisionServiceResOverlayCommon \
     FrameworksResOverlayCommon \
     FrameworksResTargetCommon \
     SettingsProviderResOverlayCommon \

@@ -47,3 +47,8 @@
 
 # Health
 /vendor/bin/hw/android\.hardware\.health-service\.lenovo    u:object_r:hal_health_default_exec:s0
+
+# Dolby Vision
+/vendor/etc/dolby_vision\.cfg    u:object_r:vendor_configs_file:s0
+
+/vendor/persist/display/dolby_vision\.cfg    u:object_r:vendor_configs_file:s0
