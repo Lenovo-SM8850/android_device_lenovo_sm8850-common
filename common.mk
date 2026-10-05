@@ -192,6 +192,8 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti.recovery
 
 # Boot images
+TARGET_BOOT_ANIMATION_RES := 1440
+
 PRODUCT_BUILD_DEBUG_BOOT_IMAGE := false
 PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
 
@@ -271,6 +273,9 @@ PRODUCT_PACKAGES += \
 # Enforce generic ramdisk allow list
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
+# Synkaeon
+SYNK_BUILD_TYPE := Unofficial
+
 # Face unlock
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml
@@ -289,9 +294,15 @@ PRODUCT_PACKAGES += \
     sscrpcd \
     vendor.qti.hardware.dsp-V1-ndk
 
+# Fingerprint
+TARGET_ENABLE_FP_OVERRIDE := false
+
 # Gatekeeper
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service-spu-qti
+
+# Google services
+WITH_GMS := true
 
 # GPS
 PRODUCT_COPY_FILES += \
@@ -391,6 +402,8 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):libinit_lenovo)
 
 # Input
+TARGET_SUPPORTS_QUICK_TAP := false
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_612b.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_17ef_Product_612b.idc \
     $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_617f.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_17ef_Product_617f.idc \
