@@ -1,0 +1,22 @@
+type videomotion_app, domain;
+typeattribute videomotion_app coredomain, mlstrustedsubject;
+app_domain(videomotion_app)
+net_domain(videomotion_app)
+binder_service(videomotion_app)
+
+allow videomotion_app app_api_service:service_manager find;
+allow videomotion_app system_api_service:service_manager find;
+
+allow videomotion_app system_app_data_file:dir create_dir_perms;
+allow videomotion_app system_app_data_file:{ file lnk_file } create_file_perms;
+
+set_prop(videomotion_app, lenovo_memc_prop)
+neverallow { domain -init -videomotion_app } lenovo_memc_prop:property_service set;
+
+get_prop({ mediaserver mediaswcodec hal_codec2_server }, lenovo_memc_prop)
+
+system_internal_prop(lenovo_memc_uid_prop)
+set_prop(videomotion_app, lenovo_memc_uid_prop)
+get_prop(mediaserver, lenovo_memc_uid_prop)
+neverallow { domain -init -videomotion_app } lenovo_memc_uid_prop:property_service set;
+neverallow { appdomain -videomotion_app } lenovo_memc_uid_prop:file read;
