@@ -519,12 +519,25 @@ PRODUCT_PACKAGES += \
 
 # USB
 PRODUCT_PACKAGES += \
+    android.hardware.usb-V1-ndk.vendor \
+    android.hardware.usb-service.lenovo \
+    android.hardware.usb.gadget-service.qti \
     init.qcom.usb.rc \
     init.qcom.usb.sh \
     usb_compositions.conf
 
 PRODUCT_SOONG_NAMESPACES += \
     vendor/qcom/opensource/usb/etc
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml \
+    frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml
+
+$(call soong_config_set_bool,lenovousb,dual_port,true)
+$(call soong_config_set,lenovousb,port0,port0)
+$(call soong_config_set,lenovousb,port1,port1)
+$(call soong_config_set,lenovousb,typec_path,/sys/class/typec/)
+$(call soong_config_set,lenovousb,gadget_config_path,/config/usb_gadget/g1/configs/b.1/)
 
 # Vendor service manager
 PRODUCT_PACKAGES += \
