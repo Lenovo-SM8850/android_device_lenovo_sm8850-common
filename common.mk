@@ -40,6 +40,31 @@ PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
 # Enforce generic ramdisk allow list
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
+# Init
+PRODUCT_PACKAGES += \
+    charger_fstab.qcom \
+    fstab.qcom \
+    fstab.qcom.vendor_ramdisk \
+    init.kernel.post_boot-alor_5_1.sh \
+    init.kernel.post_boot-alor_5_2.sh \
+    init.kernel.post_boot-alor_6_1.sh \
+    init.kernel.post_boot-alor_default_6_2.sh \
+    init.kernel.post_boot-canoe_5_1.sh \
+    init.kernel.post_boot-canoe_5_2.sh \
+    init.kernel.post_boot-canoe_6_1.sh \
+    init.kernel.post_boot-canoe_default_6_2.sh \
+    init.kernel.post_boot-memory.sh \
+    init.kernel.post_boot.sh \
+    init.qcom.early_boot.sh \
+    init.qcom.factory.rc \
+    init.qcom.rc \
+    init.qcom.sh \
+    init.qti.kernel.rc \
+    init.qti.kernel.target.rc \
+    init.qti.ufs.rc \
+    init.target.rc \
+    ueventd.qcom.rc
+
 # Partitions
 PRODUCT_BUILD_PVMFW_IMAGE := true
 
@@ -51,6 +76,10 @@ PRODUCT_PACKAGES += \
     vendor_firmware_mnt_mountpoint \
     vendor_soccp_firmware_mountpoint \
     vendor_vm-system_mountpoint
+
+# Recovery
+PRODUCT_PACKAGES += \
+    init.recovery.qcom.rc
 
 # Shipping API
 BOARD_SHIPPING_API_LEVEL := 202504
