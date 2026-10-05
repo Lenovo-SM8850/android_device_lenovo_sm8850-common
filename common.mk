@@ -40,6 +40,10 @@ PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
 # Enforce generic ramdisk allow list
 $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 
+# Fastboot
+PRODUCT_PACKAGES += \
+    android.hardware.fastboot-service.example_recovery
+
 # Init
 PRODUCT_PACKAGES += \
     charger_fstab.qcom \
