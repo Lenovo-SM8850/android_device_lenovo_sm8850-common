@@ -172,6 +172,8 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti.recovery
 
 # Boot images
+TARGET_BOOT_ANIMATION_RES := 1440
+
 PRODUCT_BUILD_DEBUG_BOOT_IMAGE := false
 PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
 
@@ -250,6 +252,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml
 
+# Evolution X
+EVO_BUILD_TYPE := Unofficial
+
 # Fastboot
 PRODUCT_PACKAGES += \
     android.hardware.fastboot-service.example_recovery
@@ -261,6 +266,12 @@ PRODUCT_PACKAGES += \
     libadsp_default_listener \
     libcdsp_default_listener \
     sscrpcd
+
+# Fingerprint
+TARGET_ENABLE_FP_OVERRIDE := false
+
+# Google services
+WITH_GMS := true
 
 # GPS
 PRODUCT_COPY_FILES += \
@@ -358,6 +369,8 @@ PRODUCT_PACKAGES += \
     ueventd.qcom.rc
 
 # Input
+TARGET_SUPPORTS_QUICK_TAP := false
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_612b.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_17ef_Product_612b.idc \
     $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_617f.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_17ef_Product_617f.idc \
