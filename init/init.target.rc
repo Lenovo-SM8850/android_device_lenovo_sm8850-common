@@ -36,6 +36,7 @@ import /vendor/etc/init/hw/init.${ro.vendor.config.lgsi.project}.rc
 import /vendor/etc/init/hw/init.qti.kernel.rc
 
 on early-init
+    setprop ro.boot.hardware.revision ${ro.boot.hwboardid}
     write /proc/sys/kernel/printk_devkmsg ratelimited
 
 on init
@@ -47,19 +48,6 @@ on init
 
 on early-fs
     start vold
-
-on fs
-    mount_all /vendor/etc/fstab.qcom --early
-    chown root system /mnt/vendor/persist
-    chmod 0771 /mnt/vendor/persist
-    restorecon_recursive /mnt/vendor/persist
-    mkdir /mnt/vendor/persist/secnvm 0770 system system
-    mkdir /mnt/vendor/persist/data 0700 system system
-
-
-on late-fs
-    #exec_start wait_for_keymaster
-    mount_all /vendor/etc/fstab.qcom --late
 
 on post-fs-data
     mkdir /vendor/data/tombstones 0771 system system
@@ -73,11 +61,6 @@ on early-boot
 
 on boot
     chmod 0666 mnt/vendor/persist/factory/audio/aw_cali.bin
-
-on init && property:ro.boot.mode=charger
-#   wait_for_prop vendor.all.modules.ready 1
-    mount_all /vendor/etc/charger_fstab.qcom --early
-
 service vendor.pd_mapper /vendor/bin/pd-mapper
     class core
     user system
