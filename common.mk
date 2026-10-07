@@ -415,6 +415,7 @@ DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 PRODUCT_PACKAGES += \
     FrameworksResTargetCommon \
     SettingsProviderResOverlayCommon \
+    SettingsResOverlayCommon \
     TetheringResOverlayCommon \
     WifiResOverlayCommon \
     WifiResTargetCommon
