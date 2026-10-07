@@ -1,0 +1,3 @@
+allow platform_app lenovo_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow priv_app lenovo_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow system_app lenovo_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
