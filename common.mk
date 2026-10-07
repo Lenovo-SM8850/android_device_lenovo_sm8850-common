@@ -397,6 +397,9 @@ PRODUCT_PACKAGES += \
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 
+PRODUCT_PACKAGES += \
+    FrameworksResOverlayCommon
+
 # Partitions
 PRODUCT_BUILD_PVMFW_IMAGE := true
 
@@ -420,6 +423,9 @@ PRODUCT_COPY_FILES += \
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service-qti
+
+$(call soong_config_set,qtipower,mode_ext_lib,//hardware/lenovo:power-ext-lenovo)
+$(call soong_config_set,qtipower,tap_to_wake_node,/proc/gesture_mode)
 
 # QSPA
 PRODUCT_PACKAGES += \
@@ -485,6 +491,18 @@ PRODUCT_COPY_FILES += \
 # Thermal
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti
+
+# Touch
+PRODUCT_PACKAGES += \
+    LenovoTouchscreenRotation \
+    LineageParts \
+    init.lenovo.touch.rc \
+    vendor.lineage.touch-service.lenovo
+
+$(call soong_config_set_bool,lenovotouch,high_touch_polling_rate,true)
+$(call soong_config_set,lenovotouch,high_report_rate_node,/proc/HighReportRate)
+$(call soong_config_set,lenovotouch,high_report_rate_enable,1)
+$(call soong_config_set,lenovotouch,high_report_rate_disable,0)
 
 # Update engine
 PRODUCT_PACKAGES += \
