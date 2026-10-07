@@ -364,6 +364,11 @@ PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.xml \
     rkp_factory_extraction_tool
 
+# Lights
+PRODUCT_PACKAGES += \
+    LenovoLegionHalo \
+    android.hardware.light-service.lenovo
+
 # Lineage Health
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
@@ -388,6 +393,9 @@ PRODUCT_COPY_FILES += \
 # Memtrack
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service
+
+# Overlays
+DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 
 # Partitions
 PRODUCT_BUILD_PVMFW_IMAGE := true
