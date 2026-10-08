@@ -371,7 +371,7 @@ PRODUCT_COPY_FILES += \
 
 # Keymint
 PRODUCT_PACKAGES += \
-    android.hardware.hardware_keystore.xml \
+    android.hardware.hardware_keystore_V4.xml \
     rkp_factory_extraction_tool
 
 # Lights
