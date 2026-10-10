@@ -54,6 +54,7 @@ ro.vendor.qcom.bluetooth.nl_xdump.supported=true
 persist.vendor.camera.privapp.list=org.lineageos.aperture,org.codeaurora.snapcam
 ro.camera.disableJpegR=true
 ro.camera.enableCamera1MaxZsl=1
+ro.camerax.extensions.enabled=true
 
 # Chipset
 ro.soc.manufacturer=QTI
