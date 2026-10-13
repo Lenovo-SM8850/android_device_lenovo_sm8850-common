@@ -443,6 +443,7 @@ vendor/firmware/gen80900_zap.mbn
 vendor/firmware/wigig.ini
 
 # Gatekeeper
+vendor/etc/init/android.hardware.gatekeeper-service-qti.rc
 vendor/etc/vintf/manifest/android.hardware.gatekeeper-service-qti.xml
 
 # GNSS location
