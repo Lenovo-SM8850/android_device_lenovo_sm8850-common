@@ -32,8 +32,22 @@ def lib_fixup_system_suffix(lib: str, partition: str) -> str:
     return f'{lib}-system' if partition == 'system_ext' else lib
 
 
+def lib_fixup_framework_suffix(lib: str, partition: str) -> str:
+    return f'{lib}-system' if partition in ('system', 'system_ext') else lib
+
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
+    'vendor.qti.ImsRtpService-V2-ndk':
+        lib_fixup_system_suffix,
+    'vendor.qti.diaghal-V1-ndk':
+        lib_fixup_framework_suffix,
+    'vendor.qti.diaghal@1.0':
+        lib_fixup_system_suffix,
+    'vendor.qti.imsrtpservice@3.0':
+        lib_fixup_system_suffix,
+    'vendor.qti.imsrtpservice@3.1':
+        lib_fixup_system_suffix,
     'vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk':
         lib_fixup_system_suffix,
 }
@@ -46,6 +60,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('\\s*<fqname>IComponentStore/dolby</fqname>', ''),
     'vendor/bin/init.qti.kernel.debug-alor.sh': blob_fixup()
         .regex_replace(r'echo 4 > \$DCC_PATH/curr_list', 'echo 6 > $DCC_PATH/curr_list'),
+    'system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml': blob_fixup()
+        .regex_replace('<privapp-permissions package="(?:org.codeaurora.dialer|com.android.mms)">[\\s\\S]*?</privapp-permissions>', ''),
     'vendor/etc/seccomp_policy/qsap_qapeservice.policy': blob_fixup()
         .add_line_if_missing('lseek: 1'),
     (
@@ -96,6 +112,10 @@ module = ExtractUtilsModule(
     namespace_imports=namespace_imports,
 )
 
+
+module.add_proprietary_file('proprietary-files-phone.txt').add_copy_files_guard(
+    'TARGET_IS_TABLET', 'true', invert=True
+)
 
 if __name__ == '__main__':
     utils = ExtractUtils.device(module)
