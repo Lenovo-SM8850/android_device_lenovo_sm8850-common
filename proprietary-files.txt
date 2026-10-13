@@ -458,6 +458,7 @@ vendor/lib64/libwfdcodecv4l2_proprietary.so
 vendor/lib64/libwfdsourcesession_proprietary.so
 
 # Gatekeeper
+vendor/etc/init/android.hardware.gatekeeper-service-qti.rc
 vendor/etc/vintf/manifest/android.hardware.gatekeeper-service-qti.xml
 
 # Widevine DRM
