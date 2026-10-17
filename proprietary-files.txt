@@ -1450,6 +1450,9 @@ vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml
 vendor/lib64/libperfdb.so
 vendor/lib64/libqti-perfextn-intf.so
 
+# Power off alarm
+system_ext/app/PowerOffAlarm/PowerOffAlarm.apk
+
 # QAPE
 vendor/bin/qsap_qapeservice
 vendor/etc/init/vendor.qsap.qapeservice.rc
