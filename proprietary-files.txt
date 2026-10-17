@@ -1586,6 +1586,9 @@ vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml
 vendor/lib64/libperfdb.so
 vendor/lib64/libqti-perfextn-intf.so
 
+# Power off alarm
+system_ext/app/PowerOffAlarm/PowerOffAlarm.apk
+
 # Sensors config
 vendor/etc/sensors/config/kaanapali_ccd_base.json
 vendor/etc/sensors/config/kaanapali_ccd_v6_0_amd.json
