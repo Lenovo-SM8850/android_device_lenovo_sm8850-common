@@ -3,6 +3,8 @@ ro.audio.spatializer_binaural_enabled_default=false
 ro.config.vc_call_vol_steps=15
 
 # Charger
+persist.sys.ax_chg_bypass=true
+persist.sys.battery_bypass_supported=true
 ro.charger.enable_suspend=1
 
 # Media
