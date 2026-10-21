@@ -13,5 +13,8 @@ persist.bluetooth.leaudio.notify.idle.during.call=true
 persist.bluetooth.leaudio_offload.disabled=false
 ro.bluetooth.leaudio_offload.supported=true
 
+# CNE
+persist.vendor.cne.feature=1
+
 # Vendor
 ro.vendor.qti.va_aosp.support=1
