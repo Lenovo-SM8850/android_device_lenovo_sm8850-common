@@ -550,6 +550,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 PRODUCT_PACKAGES += \
     preinstalled-packages-lenovo.xml
 
+# Disable the Google launcher's gesture sandbox tutorial.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sysconfig/lenovo-component-overrides.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/lenovo-component-overrides.xml
+
 # Telephony
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.sip.voip.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.sip.voip.xml
