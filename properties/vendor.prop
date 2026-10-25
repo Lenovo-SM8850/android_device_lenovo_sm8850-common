@@ -157,6 +157,7 @@ ro.incremental.enable=yes
 ro.virtual_ab.compression.threads=true
 
 # SurfaceFlinger
+debug.renderengine.backend=skiavkthreaded
 debug.sf.auto_latch_unsignaled=1
 debug.sf.disable_client_composition_cache=0
 debug.sf.early.app.duration=13666666
