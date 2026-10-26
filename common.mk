@@ -432,6 +432,7 @@ PRODUCT_COPY_FILES += \
     frameworks/av/media/libstagefright/data/media_codecs_google_video.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_video.xml
 
 $(call soong_config_set,media_codec_policy,memc,qti_2x)
+$(call soong_config_set,media_codec_policy,started_joc,dolby_eac3)
 
 # Memtrack
 PRODUCT_PACKAGES += \
