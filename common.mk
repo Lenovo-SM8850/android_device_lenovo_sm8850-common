@@ -466,6 +466,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.media.c2audio@1.0-service
 
 $(call soong_config_set,media_codec_policy,memc,qti_2x)
+$(call soong_config_set,media_codec_policy,started_joc,dolby_eac3)
 
 # Memtrack
 PRODUCT_PACKAGES += \
