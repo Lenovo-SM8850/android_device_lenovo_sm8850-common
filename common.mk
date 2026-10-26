@@ -251,6 +251,8 @@ PRODUCT_PACKAGES += \
     wfdservice64 \
     wfdvndservice
 
+$(call soong_config_set_bool,renderengine,dvs_adapter,true)
+
 # Dolby
 $(call inherit-product, hardware/lenovo/dolby/dolby.mk)
 
