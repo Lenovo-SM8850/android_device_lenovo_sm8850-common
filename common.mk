@@ -559,6 +559,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/sysconfig/lenovo-component-overrides.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/lenovo-component-overrides.xml
 
+# Allow reverse PCS associations for ASI, Play Protect, PSI and Google Glasses.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sysconfig/pcs-associations.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/pcs-associations.xml
+
 # Telephony
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.sip.voip.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.sip.voip.xml
