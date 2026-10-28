@@ -271,6 +271,10 @@ PRODUCT_PACKAGES += \
     libcdsp_default_listener \
     sscrpcd
 
+# Game performance
+PRODUCT_PACKAGES += \
+    vendor.lenovo.game-policy
+
 # Fingerprint
 TARGET_ENABLE_FP_OVERRIDE := false
 
