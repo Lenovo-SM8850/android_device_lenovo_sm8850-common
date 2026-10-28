@@ -585,6 +585,7 @@ PRODUCT_COPY_FILES += \
 
 # VINTF
 DEVICE_MANIFEST_FILE := $(LENOVO_DEVICE_MANIFEST_FILES) $(LOCAL_PATH)/vintf/manifest_canoe.xml
+ODM_MANIFEST_FILES := $(LOCAL_PATH)/vintf/bluetooth_audio.xml
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
