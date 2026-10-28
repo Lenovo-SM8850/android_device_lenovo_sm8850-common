@@ -288,6 +288,10 @@ PRODUCT_PACKAGES += \
 # Fingerprint
 TARGET_ENABLE_FP_OVERRIDE := false
 
+# Game performance
+PRODUCT_PACKAGES += \
+    io.github.miner7222.gameperf-service
+
 # Gatekeeper
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service-spu-qti
