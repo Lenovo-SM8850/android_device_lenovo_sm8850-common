@@ -147,6 +147,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libqcodec2_v4l2codec.so': blob_fixup()
         .patch_file('blob-patches/libqcodec2_v4l2codec.py'),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
+        .add_line_if_missing('clock_gettime: 1')
         .add_line_if_missing('lseek: 1'),
     'vendor/lib64/libcamxdumpinforecorder.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
