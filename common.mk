@@ -303,6 +303,7 @@ TARGET_ENABLE_FP_OVERRIDE := false
 
 # Game performance
 PRODUCT_PACKAGES += \
+    LenovoGameScene \
     io.github.miner7222.gameperf-service
 
 # Gatekeeper
