@@ -273,6 +273,7 @@ PRODUCT_PACKAGES += \
 
 # Game performance
 PRODUCT_PACKAGES += \
+    LenovoGameScene \
     vendor.lenovo.game-policy
 
 # Fingerprint
