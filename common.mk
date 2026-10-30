@@ -335,7 +335,7 @@ TARGET_USES_VULKAN := true
 PRODUCT_PACKAGES += \
     charger_fstab.qcom \
     fstab.qcom \
-    fstab.qcom.vendor_ramdisk \
+    fstab.qcom.first_stage_ramdisk \
     init.kernel.post_boot-alor_5_1.sh \
     init.kernel.post_boot-alor_5_2.sh \
     init.kernel.post_boot-alor_6_1.sh \
