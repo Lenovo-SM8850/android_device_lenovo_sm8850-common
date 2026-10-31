@@ -290,6 +290,7 @@ TARGET_ENABLE_FP_OVERRIDE := false
 
 # Game performance
 PRODUCT_PACKAGES += \
+    GameTuning \
     LenovoGameScene \
     io.github.miner7222.gameperf-service
 
@@ -602,7 +603,8 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/lenovo \
     hardware/lenovo/audio/converter \
-    hardware/qcom-caf/bootctrl
+    hardware/qcom-caf/bootctrl \
+    packages/apps/GameTuning
 
 # Storage
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
