@@ -273,6 +273,7 @@ PRODUCT_PACKAGES += \
 
 # Game performance
 PRODUCT_PACKAGES += \
+    GameTuning \
     LenovoGameScene \
     vendor.lenovo.game-policy
 
@@ -551,7 +552,8 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/lenovo \
     hardware/lenovo/audio/converter \
-    hardware/qcom-caf/bootctrl
+    hardware/qcom-caf/bootctrl \
+    packages/apps/GameTuning
 
 # Storage
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
