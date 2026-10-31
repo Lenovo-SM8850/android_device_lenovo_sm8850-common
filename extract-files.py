@@ -199,6 +199,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml',
     ): blob_fixup()
         .regex_replace(r'(\s*)(<name>android.hardware.media.c2</name>)(?:\s*<version>\d+</version>)?', r'\1\2\1<version>2</version>'),
+    'vendor/etc/vintf/manifest/qms-saidl.xml': blob_fixup()
+        .regex_replace(r'\s*<hal format="aidl">\s*<name>vendor\.qti\.data\.dmapconsent</name>\s*<version>2</version>\s*<fqname>IService/default</fqname>\s*</hal>', ''),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
         .add_line_if_missing('clock_gettime: 1')
         .add_line_if_missing('lseek: 1'),
