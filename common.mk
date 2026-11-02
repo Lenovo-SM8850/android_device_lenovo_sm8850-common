@@ -113,9 +113,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.audio.common-V1-ndk.vendor \
-    android.hardware.audio.core-V3-ndk.vendor \
     android.hardware.audio.core.sounddose-V1-ndk.vendor \
-    android.hardware.audio.core.sounddose-V3-ndk.vendor \
     audio.bluetooth.default \
     audio.r_submix.default \
     audio.usb.default \
@@ -180,7 +178,6 @@ PRODUCT_PACKAGES += \
     libtinyalsav2 \
     libtinycompress \
     libvisualizeraidl \
-    qti-audio-types-aidl-V1-ndk.vendor \
     sva_plugin
 
 $(call soong_config_set,qtiaudio,extra_device_virtuals,4)
