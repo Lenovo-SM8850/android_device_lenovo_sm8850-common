@@ -496,6 +496,11 @@ vendor/lib64/libsnsutils.so
 vendor/lib64/libsuidlookup.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
 
+# Graphics profile registration
+system_ext/lib64/libtrigger-handler.so
+system_ext/lib64/vendor.qti.qspmhal-V1-ndk.so;MODULE=vendor.qti.qspmhal-V1-ndk-system
+system_ext/lib64/vendor.qti.snapdragonServices-V2-ndk.so;MODULE=vendor.qti.snapdragonServices-V2-ndk-system
+
 # Haptic waveforms
 vendor/etc/acdbdata/haptics_data/click.pcm
 vendor/etc/acdbdata/haptics_data/double_click.pcm
