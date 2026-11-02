@@ -292,7 +292,8 @@ TARGET_ENABLE_FP_OVERRIDE := false
 PRODUCT_PACKAGES += \
     GameTuning \
     LenovoGameScene \
-    io.github.miner7222.gameperf-service
+    io.github.miner7222.gameperf-service \
+    vendor.qti.qspmhal-V1-ndk
 
 # Gatekeeper
 PRODUCT_PACKAGES += \
