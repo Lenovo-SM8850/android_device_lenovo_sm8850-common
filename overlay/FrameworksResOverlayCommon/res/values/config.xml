@@ -73,6 +73,8 @@
     <dimen name="rounded_corner_radius_adjustment">25px</dimen>
     <integer name="config_autoBrightnessBrighteningLightDebounce">2000</integer>
     <integer name="config_autoBrightnessDarkeningLightDebounce">3000</integer>
+    <!-- Use linear ramps for fast changes and automatic brightening. -->
+    <bool name="config_brightnessRampLinearSpace">true</bool>
     <string name="config_displayLightSensorType" translatable="false">defaultlightsensor</string>
     <integer-array name="config_availableColorModes">
         <item>257</item>
