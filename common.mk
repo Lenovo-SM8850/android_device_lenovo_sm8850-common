@@ -471,7 +471,7 @@ PRODUCT_PACKAGES += \
 
 # Runtime libraries
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.paleventnotifier-V2-ndk.vendor
+    vendor.qti.hardware.paleventnotifier-V3-ndk.vendor
 
 # Sensors
 PRODUCT_COPY_FILES += \
