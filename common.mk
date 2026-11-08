@@ -226,7 +226,6 @@ PRODUCT_PACKAGES += \
 
 # Display
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/display/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \
     $(LOCAL_PATH)/configs/display/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml \
     hardware/qcom-caf/sm8850/display/core/snapalloc/resources/camera_alignments.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/camera_alignments.json \
@@ -344,7 +343,6 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-canoe_5_1.sh \
     init.kernel.post_boot-canoe_5_2.sh \
     init.kernel.post_boot-canoe_6_1.sh \
-    init.kernel.post_boot-canoe_default_6_2.sh \
     init.kernel.post_boot-memory.sh \
     init.kernel.post_boot.sh \
     init.qcom.early_boot.sh \
