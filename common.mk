@@ -654,7 +654,7 @@ PRODUCT_PACKAGES += \
 
 # Touch
 PRODUCT_PACKAGES += \
-    LenovoTouchscreenRotation \
+    LenovoTouch \
     LineageParts \
     init.lenovo.touch.rc \
     vendor.lineage.touch-service.lenovo
