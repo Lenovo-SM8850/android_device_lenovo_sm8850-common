@@ -90,6 +90,8 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/WfdService.patch'),
     'system/etc/init/gppservice.rc': blob_fixup()
         .patch_file('blob-patches/gppservice.rc.py'),
+    'system/lib64/libgpphexlpsession.so': blob_fixup()
+        .patch_file('blob-patches/libgpphexlpsession.py'),
     'system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml': blob_fixup()
         .regex_replace('<privapp-permissions package="(?:org.codeaurora.dialer|com.android.mms)">[\\s\\S]*?</privapp-permissions>', ''),
     (
