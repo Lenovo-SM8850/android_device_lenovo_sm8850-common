@@ -30,5 +30,9 @@ persist.data.df.ul_mode=5
 persist.data.wda.enable=true
 persist.rmnet.data.enable=true
 
+# Radio
+ril.subscription.types=NV,RUIM
+telephony.active_modems.max_count=2
+
 # Vendor
 ro.vendor.qti.va_aosp.support=1
