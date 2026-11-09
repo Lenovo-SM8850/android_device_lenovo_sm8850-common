@@ -481,6 +481,7 @@ vendor/firmware/haptic_rtp_osc_24K_5s.bin
 vendor/firmware/haptic_rtp_silk.bin
 
 # Init
+system/etc/init/gppservice.rc
 vendor/etc/init/android.hardware.security.secretkeeper-service-qti.rc
 vendor/etc/init/avf_qcvm_manager.rc
 vendor/etc/init/dcfd.rc
@@ -526,6 +527,8 @@ vendor/firmware/factory_all_on_red.bin
 vendor/firmware/factory_all_on_white.bin
 
 # Media
+system/lib64/libgppvppgfrcplussession.so
+system_ext/lib64/vendor.qti.hardware.vpp-V1-ndk.so;MODULE=vendor.qti.hardware.vpp-V1-ndk-system
 vendor/bin/vppservice
 vendor/etc/init/init.qti.media.rc
 vendor/etc/init/vppservice.rc
@@ -621,6 +624,8 @@ vendor/lib64/vendor.qti.memory.pasrmanager-V1-ndk.so
 vendor/lib64/vendor.qti.qccsyshal_aidl-V1-ndk.so
 
 # Platform configuration
+system/etc/gpp_app_list
+system/etc/seccomp_policy/gppservice.policy
 vendor/etc/avf/early_vms_oem_vm.xml
 vendor/etc/bpf/qmsUidStats.o
 vendor/etc/cgroups.json
@@ -651,6 +656,7 @@ vendor/etc/sysconfig/cacert-oem-defined-uids.xml
 vendor/etc/wfdconfig.xml
 
 # Platform HAL interfaces
+system/lib64/vendor.qti.hardware.hexlp-V3-ndk.so
 vendor/bin/hw/vendor.qti.hardware.minkipcbinder@1.0-service
 vendor/lib64/vendor.qti.data.factoryservice-V2-ndk.so
 vendor/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so
@@ -762,6 +768,11 @@ odm/lib64/outconvfiltcoeff.bin
 odm/lib64/outconvfiltcoeffcq2x2.bin
 odm/lib64/outconvfiltcoeffcq4x4.bin
 odm/lib64/outconvfiltcoeffqpd4x4.bin
+system/bin/gppservice
+system/lib64/libgppextension.so
+system/lib64/libgpphexlpsession.so
+system/lib64/libgpppreprocessing.so
+system/lib64/libgpptxr.so
 system_ext/lib64/extractors/libmmparserextractor.so
 system_ext/lib64/libmmosal.so
 system_ext/lib64/libmmparser_lite.so
