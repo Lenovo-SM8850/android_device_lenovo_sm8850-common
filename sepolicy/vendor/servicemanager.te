@@ -1,1 +1,3 @@
 allow servicemanager { mediacodec mediaswcodec }:binder call;
+
+allow vndservicemanager vendor_wfdhdcphalservice_qti:binder call;
