@@ -277,6 +277,8 @@ PRODUCT_PACKAGES += \
     LenovoGameScene \
     vendor.lenovo.game-policy
 
+$(call inherit-product, vendor/qcom/gpudrivers/gpudrivers.mk)
+
 # Fingerprint
 TARGET_ENABLE_FP_OVERRIDE := false
 
