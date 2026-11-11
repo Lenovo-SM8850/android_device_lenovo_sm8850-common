@@ -40,6 +40,7 @@ PRODUCT_AAPT_CONFIG := normal large xlarge
 
 # Audio
 PRODUCT_PACKAGES += \
+    ViPER4Android \
     android.hardware.audio.common-V1-ndk.vendor \
     android.hardware.audio.core.sounddose-V1-ndk.vendor \
     audio.bluetooth.default \
@@ -108,6 +109,7 @@ PRODUCT_PACKAGES += \
     libstream_ultrasound \
     libtinyalsav2 \
     libtinycompress \
+    libv4a_aidl \
     libvisualizeraidl \
     libvolumelistener \
     libwfdaac.lenovo \

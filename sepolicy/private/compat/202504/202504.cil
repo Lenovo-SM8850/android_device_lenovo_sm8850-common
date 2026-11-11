@@ -5,3 +5,6 @@
 (typeattributeset dataext_file_202504 (dataext_file))
 (expandtypeattribute (dataext_file_202504) true)
 (typeattribute dataext_file_202504)
+(typeattributeset viper4android_app_202504 (viper4android_app))
+(expandtypeattribute (viper4android_app_202504) true)
+(typeattribute viper4android_app_202504)
