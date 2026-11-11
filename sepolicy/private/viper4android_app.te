@@ -1,0 +1,5 @@
+typeattribute viper4android_app coredomain;
+app_domain(viper4android_app)
+net_domain(viper4android_app)
+bluetooth_domain(viper4android_app)
+priv_app_domain(viper4android_app)
