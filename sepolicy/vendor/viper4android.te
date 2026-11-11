@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+type viper_control_service, service_manager_type;
+
+add_service(hal_audio_default, viper_control_service)
+
+allow viper4android_app servicemanager:service_manager list;
+allow viper4android_app viper_control_service:service_manager find;
+binder_call(viper4android_app, hal_audio_default)
