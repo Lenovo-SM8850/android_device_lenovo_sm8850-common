@@ -4,4 +4,5 @@
   ( new_objects
     dataext_block_device
     dataext_file
+    viper4android_app
   ))
