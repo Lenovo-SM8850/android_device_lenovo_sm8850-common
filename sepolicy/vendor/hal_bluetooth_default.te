@@ -1,0 +1,2 @@
+allow hal_bluetooth_default self:netlink_route_socket nlmsg;
+allowxperm hal_bluetooth_default self:netlink_route_socket nlmsg priv_route_socket_nlmsgs;
