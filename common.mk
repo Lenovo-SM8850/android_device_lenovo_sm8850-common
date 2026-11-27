@@ -452,6 +452,7 @@ PRODUCT_PACKAGES += \
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 
 PRODUCT_PACKAGES += \
+    BtHelperResOverlayCommon \
     DolbyVisionServiceResOverlayCommon \
     FrameworksResOverlayCommon \
     FrameworksResTargetCommon \
