@@ -1,4 +1,5 @@
 # Audio
+ro.audio.spatializer_binaural_enabled_default=false
 ro.config.vc_call_vol_steps=15
 
 # Charger
