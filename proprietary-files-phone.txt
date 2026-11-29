@@ -3,7 +3,10 @@
 
 # Optional modem payload
 system/lib64/vendor.qti.diaghal-V1-ndk.so;MODULE=vendor.qti.diaghal-V1-ndk-system
+system_ext/bin/imsvtdaemon
+system_ext/etc/init/imsvtdaemon.rc
 system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml
+system_ext/etc/seccomp_policy/imsvtdaemon.policy
 system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml
 system_ext/lib64/lib-imsvideocodec.so
 system_ext/lib64/lib-imsvt.so
@@ -12,6 +15,7 @@ system_ext/lib64/lib-imsvtutils.so
 system_ext/lib64/libdiag_system.so
 system_ext/lib64/libimsmedia_jni.so
 system_ext/lib64/vendor.qti.ImsRtpService-V2-ndk.so;MODULE=vendor.qti.ImsRtpService-V2-ndk-system
+system_ext/lib64/vendor.qti.ImsVtService-ndk.so
 system_ext/lib64/vendor.qti.diaghal@1.0.so;MODULE=vendor.qti.diaghal@1.0-system
 system_ext/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE=vendor.qti.imsrtpservice@3.0-system
 system_ext/lib64/vendor.qti.imsrtpservice@3.1.so;MODULE=vendor.qti.imsrtpservice@3.1-system
