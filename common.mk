@@ -51,6 +51,7 @@ PRODUCT_PACKAGES += \
 # Audio
 PRODUCT_PACKAGES += \
     ViPER4Android \
+    ViPER4AndroidTranslations \
     android.hardware.audio.common-V1-ndk.vendor \
     android.hardware.audio.core.sounddose-V1-ndk.vendor \
     audio.bluetooth.default \
@@ -755,3 +756,6 @@ PRODUCT_PACKAGES += \
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/lenovo/sm8850-common/sm8850-common-vendor.mk)
+
+# Translations
+$(call inherit-product-if-exists, vendor/translations/translations.mk)

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="color_mode_option_vibrant_canoe">선명함</string>
+    <string name="color_mode_option_standard_canoe">표준</string>
+    <string name="show_stylus_pointer_icon">펜을 화면에 가까이 대면 포인터 표시</string>
+</resources>
