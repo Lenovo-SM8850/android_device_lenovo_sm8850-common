@@ -10,6 +10,7 @@ blocklist fc0011
 blocklist fc0012
 blocklist fc0013
 blocklist fc2580
+blocklist icnss2
 blocklist ipclite_test
 blocklist it913x
 blocklist limits_stat
@@ -30,6 +31,7 @@ blocklist mxl301rf
 blocklist net_failover
 blocklist qca_cld3_kiwi
 blocklist qca_cld3_kiwi_v2
+blocklist qca_cld3_wcn7750
 blocklist qm1d1b0004
 blocklist qm1d1c0042
 blocklist qt1010
