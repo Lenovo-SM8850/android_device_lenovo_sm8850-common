@@ -61,6 +61,7 @@ on early-boot
 
 on boot
     chmod 0666 mnt/vendor/persist/factory/audio/aw_cali.bin
+    write /sys/kernel/cnss/recovery 1
 service vendor.pd_mapper /vendor/bin/pd-mapper
     class core
     user system
