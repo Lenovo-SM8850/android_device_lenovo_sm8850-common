@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from wuji (TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.068_ST_261031).
+## are from wuji (TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.116_ST_261126).
 
 # Audio
 vendor/bin/hw/vendor.qti.media.c2audio@1.0-service;DISABLE_DEPS
