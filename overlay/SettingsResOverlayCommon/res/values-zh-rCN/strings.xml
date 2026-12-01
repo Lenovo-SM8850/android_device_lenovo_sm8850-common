@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="color_mode_option_vibrant_canoe">鲜艳</string>
+    <string name="color_mode_option_standard_canoe">标准</string>
+    <string name="show_stylus_pointer_icon">触控笔悬停在屏幕上方时显示指针</string>
+</resources>

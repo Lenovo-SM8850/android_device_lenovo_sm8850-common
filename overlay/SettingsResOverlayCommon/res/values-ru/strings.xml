@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="color_mode_option_vibrant_canoe">Яркий</string>
+    <string name="color_mode_option_standard_canoe">Стандартный</string>
+    <string name="show_stylus_pointer_icon">Показывать указатель при приближении стилуса к экрану</string>
+</resources>
