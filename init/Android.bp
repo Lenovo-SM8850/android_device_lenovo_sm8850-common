@@ -66,6 +66,18 @@ prebuilt_etc {
 }
 
 sh_binary {
+    name: "init.class_main.sh",
+    src: "init.class_main.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe.sh",
+    src: "init.kernel.post_boot-canoe.sh",
+    vendor: true,
+}
+
+sh_binary {
     name: "init.kernel.post_boot-canoe_5_1.sh",
     src: "init.kernel.post_boot-canoe_5_1.sh",
     vendor: true,
@@ -96,6 +108,12 @@ sh_binary {
 }
 
 sh_binary {
+    name: "init.qcom.class_core.sh",
+    src: "init.qcom.class_core.sh",
+    vendor: true,
+}
+
+sh_binary {
     name: "init.qcom.early_boot.sh",
     src: "init.qcom.early_boot.sh",
     vendor: true,
@@ -104,6 +122,18 @@ sh_binary {
 sh_binary {
     name: "init.qcom.sh",
     src: "init.qcom.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qti.keymaster.sh",
+    src: "init.qti.keymaster.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qti.write.sh",
+    src: "init.qti.write.sh",
     vendor: true,
 }
 
