@@ -19,4 +19,61 @@
         <item>8</item>
         <item>3</item>
     </string-array>
+
+    <!-- Default app profiles, from system/etc/audioeffect_whitelist.xml of
+         TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.116_ST_261126: music apps 2 (Music), video apps 1 (Movie). -->
+    <string-array name="config_defaultAppProfiles">
+        <item>com.tencent.qqmusic:2</item>
+        <item>com.netease.cloudmusic:2</item>
+        <item>com.kugou.android:2</item>
+        <item>fm.xiami.main:2</item>
+        <item>cn.kuwo.player:2</item>
+        <item>com.android.app.migu:2</item>
+        <item>com.ting.mp3.android:2</item>
+        <item>com.spotify.music:2</item>
+        <item>com.apple.android.music:2</item>
+        <item>com.amazon.mp3:2</item>
+        <item>com.google.android.apps.youtube.music:2</item>
+        <item>com.pandora.android:2</item>
+        <item>deezer.android.app:2</item>
+        <item>com.soundcloud.android:2</item>
+        <item>com.aspiro.tidal:2</item>
+        <item>com.jio.media.jiobeats:2</item>
+        <item>com.gaana:2</item>
+        <item>com.bsbportal.music:2</item>
+        <item>com.clearchannel.iheartradio.controller:2</item>
+        <item>com.shazam.android:2</item>
+        <item>com.tencent.ibg.joox:2</item>
+        <item>ru.yandex.music:2</item>
+        <item>com.anghami:2</item>
+        <item>com.iloen.melon:2</item>
+        <item>com.skysoft.kkbox.android:2</item>
+        <item>com.tencent.qqlive:1</item>
+        <item>com.qiyi.video:1</item>
+        <item>com.qiyi.video.pad:1</item>
+        <item>com.youku.phone:1</item>
+        <item>tv.danmaku.bili:1</item>
+        <item>com.hunantv.imgo.activity:1</item>
+        <item>com.sohu.sohuvideo:1</item>
+        <item>com.letv.android.client:1</item>
+        <item>com.pplive.androidphone:1</item>
+        <item>com.google.android.youtube:1</item>
+        <item>com.netflix.mediaclient:1</item>
+        <item>com.amazon.avod.thirdpartyclient:1</item>
+        <item>com.disney.disneyplus:1</item>
+        <item>com.hulu.plus:1</item>
+        <item>tv.twitch.android.app:1</item>
+        <item>com.vimeo.android.videoapp:1</item>
+        <item>com.dailymotion.dailymotion:1</item>
+        <item>com.viki.android:1</item>
+        <item>in.startv.hotstar:1</item>
+        <item>com.mxtech.videoplayer.ad:1</item>
+        <item>com.viu.phone:1</item>
+        <item>com.sonyliv:1</item>
+        <item>com.graymatrix.did:1</item>
+        <item>com.tv.v18.viola:1</item>
+        <item>com.hbo.hbonow:1</item>
+        <item>com.zui.filemanager:1</item>
+        <item>com.zui.gallery:1</item>
+    </string-array>
 </resources>
