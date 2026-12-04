@@ -33,6 +33,9 @@
 # Base path for all VM's
 firmware_directories /vendor/vm-system/
 
+# Pen raw data
+/dev/lenovo_penraw 0444 root root
+
 # Rear RGB ring
 /sys/class/leds/aw22xxx_led reg 0660 system system
 /sys/class/leds/aw22xxx_led effect 0660 system system
