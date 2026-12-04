@@ -897,7 +897,6 @@ vendor/etc/init/qwesd.rc
 vendor/etc/init/shsusrd.rc
 vendor/etc/init/snapdragon_services.rc
 vendor/etc/init/tlpd.rc
-vendor/etc/init/vendor.lenovo.hardware.ufs-service.rc
 vendor/etc/init/vendor.qti.MemHal-service.rc
 vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/init/vendor.qti.hardware.alarm-service.rc
@@ -1207,7 +1206,6 @@ vendor/etc/wfdconfig.xml
 
 # Platform HAL interfaces
 vendor/bin/hw/vendor.qti.hardware.minkipcbinder@1.0-service
-vendor/lib64/vendor.lenovo.hardware.ufs-V1-ndk.so
 vendor/lib64/vendor.qti.MemHal-V1-ndk.so
 vendor/lib64/vendor.qti.data.factoryservice-V2-ndk.so
 vendor/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so
@@ -1371,7 +1369,6 @@ vendor/bin/hdcp1prov
 vendor/bin/hdcp2p2prov
 vendor/bin/hw/android.hardware.security.secretkeeper-service-qti
 vendor/bin/hw/qconfigservice
-vendor/bin/hw/vendor.lenovo.hardware.ufs-service
 vendor/bin/hw/vendor.qti.hardware.alarm-service
 vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti
 vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service
@@ -1605,7 +1602,6 @@ vendor/etc/vintf/manifest/qasr_vintf.xml
 vendor/etc/vintf/manifest/qesdk-manager.xml
 vendor/etc/vintf/manifest/qms-saidl.xml
 vendor/etc/vintf/manifest/snapdragon_services.xml
-vendor/etc/vintf/manifest/vendor.lenovo.hardware.ufs-service.xml
 vendor/etc/vintf/manifest/vendor.qti.MemHal.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml
