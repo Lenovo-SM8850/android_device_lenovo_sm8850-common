@@ -104,6 +104,21 @@ on init && property:ro.boot.mode=charger
     mount_all /vendor/etc/charger_fstab.qcom --early
 
 
+on late-init
+    chmod 0666 /sys/class/leds/vibrator_r/activate
+    chmod 0666 /sys/class/leds/vibrator_r/activate_mode
+    chmod 0666 /sys/class/leds/vibrator_r/index
+    chmod 0666 /sys/class/leds/vibrator_r/duration
+    chmod 0666 /sys/class/leds/vibrator_r/gain
+    chmod 0666 /sys/class/leds/vibrator_r/double
+    chmod 0666 /sys/class/leds/vibrator_l/activate
+    chmod 0666 /sys/class/leds/vibrator_l/activate_mode
+    chmod 0666 /sys/class/leds/vibrator_l/index
+    chmod 0666 /sys/class/leds/vibrator_l/duration
+    chmod 0666 /sys/class/leds/vibrator_l/gain
+    chmod 0666 /sys/class/leds/vibrator_l/double
+
+
 on charger
     start vendor.power_off_alarm
     write /sys/kernel/cnss/charger_mode 1

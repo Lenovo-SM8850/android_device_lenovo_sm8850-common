@@ -691,14 +691,11 @@ vendor/lib64/libsuidlookup.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
 
 # Haptic HAL
-vendor/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc
-vendor/etc/vintf/manifest/vendor.lenovo.hardware.vibrator_dual-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service.xml:vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service-lenovo.xml
 vendor/lib64/libaacvibrator.so
 vendor/lib64/libqtivibratoreffect.so:vendor/lib64/libqtivibratoreffect-lenovo.so;FIX_SONAME
 vendor/lib64/libqtivibratoreffectoffload.so:vendor/lib64/libqtivibratoreffectoffload-lenovo.so;FIX_SONAME
 vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk.so
-vendor/lib64/vendor.lenovo.hardware.vibrator_dual-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.vibrator.impl.so:vendor/lib64/vendor.qti.hardware.vibrator.impl-lenovo.so;FIX_SONAME
 vendor/lib64/vendor.qti.hardware.vibratorCL.impl.so:vendor/lib64/vendor.qti.hardware.vibratorCL.impl-lenovo.so;FIX_SONAME
 vendor/lib64/vendor.qti.hardware.vibratorOL.impl.so:vendor/lib64/vendor.qti.hardware.vibratorOL.impl-lenovo.so;FIX_SONAME
