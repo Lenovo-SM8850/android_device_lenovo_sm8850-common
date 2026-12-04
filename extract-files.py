@@ -110,8 +110,6 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/WfdService.patch'),
     ('vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini', 'vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini'): blob_fixup()
         .call(enable_ull_scan_requests, need_tmp_dir=False),
-    'vendor/bin/init.qti.kernel.debug-alor.sh': blob_fixup()
-        .regex_replace(r'echo 4 > \$DCC_PATH/curr_list', 'echo 6 > $DCC_PATH/curr_list'),
     'system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml': blob_fixup()
         .regex_replace('<privapp-permissions package="(?:org.codeaurora.dialer|com.android.mms)">[\\s\\S]*?</privapp-permissions>', ''),
     (
@@ -188,8 +186,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
     'vendor/bin/hw/vendor.qti.media.c2@1.0-service': blob_fixup()
         .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so'),
-    'vendor/bin/init.qti.kernel.early_debug.sh': blob_fixup()
-        .regex_replace(r'Copyright \(c\) Qualcomm Technologies, Inc\. and/or its subsidiaries\.', 'Copyright (c) 2024-2025 Qualcomm Technologies, Inc.'),
     'vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini': blob_fixup()
         .call(enable_ull_scan_requests, need_tmp_dir=False),
     'vendor/lib64/camera/components/com.qti.node.dewarp.so': blob_fixup()
