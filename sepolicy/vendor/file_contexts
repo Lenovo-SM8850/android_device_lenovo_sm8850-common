@@ -9,11 +9,6 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.face@(1|4)\.0-service\.face  u:object_r:vendor_biometricsface_exec:s0
 
 # Init shell scripts
-/(vendor|system/vendor)/bin/setwlansardsi0.sh          u:object_r:vendor_qti_init_shell_exec:s0
-/(vendor|system/vendor)/bin/setwlansardsi1.sh          u:object_r:vendor_qti_init_shell_exec:s0
-/(vendor|system/vendor)/bin/setwlansardsi2.sh          u:object_r:vendor_qti_init_shell_exec:s0
-/(vendor|system/vendor)/bin/setwlansardsi3.sh          u:object_r:vendor_qti_init_shell_exec:s0
-/(vendor|system/vendor)/bin/setwlansardsi4.sh          u:object_r:vendor_qti_init_shell_exec:s0
 /(vendor|system/vendor)/bin/profile_config_service.sh  u:object_r:vendor_qti_init_shell_exec:s0
 
 # Data
