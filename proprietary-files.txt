@@ -1207,7 +1207,6 @@ vendor/etc/wfdconfig.xml
 
 # Platform HAL interfaces
 vendor/bin/hw/vendor.qti.hardware.minkipcbinder@1.0-service
-vendor/lib64/vendor.lenovo.hardware.touchscreen-V5-ndk.so
 vendor/lib64/vendor.lenovo.hardware.ufs-V1-ndk.so
 vendor/lib64/vendor.qti.MemHal-V1-ndk.so
 vendor/lib64/vendor.qti.data.factoryservice-V2-ndk.so
@@ -1606,7 +1605,6 @@ vendor/etc/vintf/manifest/qasr_vintf.xml
 vendor/etc/vintf/manifest/qesdk-manager.xml
 vendor/etc/vintf/manifest/qms-saidl.xml
 vendor/etc/vintf/manifest/snapdragon_services.xml
-vendor/etc/vintf/manifest/vendor.lenovo.hardware.touchscreen-service.xml
 vendor/etc/vintf/manifest/vendor.lenovo.hardware.ufs-service.xml
 vendor/etc/vintf/manifest/vendor.qti.MemHal.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
