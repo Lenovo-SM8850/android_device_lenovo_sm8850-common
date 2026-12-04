@@ -353,10 +353,6 @@ PRODUCT_PACKAGES += \
     charger_fstab.qcom \
     fstab.qcom \
     fstab.qcom.first_stage_ramdisk \
-    init.kernel.post_boot-alor_5_1.sh \
-    init.kernel.post_boot-alor_5_2.sh \
-    init.kernel.post_boot-alor_6_1.sh \
-    init.kernel.post_boot-alor_default_6_2.sh \
     init.kernel.post_boot-canoe_5_1.sh \
     init.kernel.post_boot-canoe_5_2.sh \
     init.kernel.post_boot-canoe_6_1.sh \

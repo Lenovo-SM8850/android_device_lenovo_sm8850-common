@@ -1391,7 +1391,6 @@ vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti
 vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service
 vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
 vendor/bin/init.class_main.sh
-vendor/bin/init.kernel.post_boot-alor.sh
 vendor/bin/init.kernel.post_boot-canoe.sh
 vendor/bin/init.qcom.class_core.sh
 vendor/bin/init.qti.write.sh
