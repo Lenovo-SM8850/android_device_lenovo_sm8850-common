@@ -363,11 +363,14 @@ PRODUCT_PACKAGES += \
     init.qcom.class_core.sh \
     init.qcom.early_boot.sh \
     init.qcom.factory.rc \
+    init.qcom.post_boot.sh \
     init.qcom.rc \
     init.qcom.sh \
     init.qti.kernel.rc \
     init.qti.kernel.target.rc \
     init.qti.keymaster.sh \
+    init.qti.media.sh \
+    init.qti.qcv.sh \
     init.qti.ufs.rc \
     init.qti.write.sh \
     init.target.rc \

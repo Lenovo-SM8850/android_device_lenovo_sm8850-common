@@ -120,6 +120,12 @@ sh_binary {
 }
 
 sh_binary {
+    name: "init.qcom.post_boot.sh",
+    src: "init.qcom.post_boot.sh",
+    vendor: true,
+}
+
+sh_binary {
     name: "init.qcom.sh",
     src: "init.qcom.sh",
     vendor: true,
@@ -128,6 +134,18 @@ sh_binary {
 sh_binary {
     name: "init.qti.keymaster.sh",
     src: "init.qti.keymaster.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qti.media.sh",
+    src: "init.qti.media.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qti.qcv.sh",
+    src: "init.qti.qcv.sh",
     vendor: true,
 }
 
