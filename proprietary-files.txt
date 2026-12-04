@@ -441,7 +441,6 @@ vendor/bin/hw/android.hardware.security.keymint-service-spu-qti;DISABLE_DEPS
 vendor/bin/hw/android.hardware.weaver-service-spu-qti
 vendor/bin/hw/vendor.qti.hardware.spu-service
 vendor/bin/hw/vendor.qti.hardware.trustedui-aidl-service-qti
-vendor/bin/init.qti.keymaster.sh
 vendor/bin/trusteduilistener
 vendor/etc/android.hardware.security.onekeymint-service-qti.rc
 vendor/etc/avf/early_vms_trusted_vm.xml
@@ -1390,10 +1389,6 @@ vendor/bin/hw/vendor.qti.hardware.alarm-service
 vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti
 vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service
 vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
-vendor/bin/init.class_main.sh
-vendor/bin/init.kernel.post_boot-canoe.sh
-vendor/bin/init.qcom.class_core.sh
-vendor/bin/init.qti.write.sh
 vendor/bin/ipacm-diag
 vendor/bin/ipp_key_gen
 vendor/bin/irsc_util

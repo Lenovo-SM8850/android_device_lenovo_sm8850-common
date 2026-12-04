@@ -353,18 +353,23 @@ PRODUCT_PACKAGES += \
     charger_fstab.qcom \
     fstab.qcom \
     fstab.qcom.first_stage_ramdisk \
+    init.class_main.sh \
+    init.kernel.post_boot-canoe.sh \
     init.kernel.post_boot-canoe_5_1.sh \
     init.kernel.post_boot-canoe_5_2.sh \
     init.kernel.post_boot-canoe_6_1.sh \
     init.kernel.post_boot-memory.sh \
     init.kernel.post_boot.sh \
+    init.qcom.class_core.sh \
     init.qcom.early_boot.sh \
     init.qcom.factory.rc \
     init.qcom.rc \
     init.qcom.sh \
     init.qti.kernel.rc \
     init.qti.kernel.target.rc \
+    init.qti.keymaster.sh \
     init.qti.ufs.rc \
+    init.qti.write.sh \
     init.target.rc \
     ueventd.qcom.rc
 
