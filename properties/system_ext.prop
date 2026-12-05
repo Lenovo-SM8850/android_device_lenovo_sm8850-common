@@ -29,6 +29,7 @@ persist.data.df.mux_count=8
 persist.data.df.ul_mode=5
 persist.data.wda.enable=true
 persist.rmnet.data.enable=true
+persist.vendor.data.mode=concurrent
 
 # Radio
 ril.subscription.types=NV,RUIM
