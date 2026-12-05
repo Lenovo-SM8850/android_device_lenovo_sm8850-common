@@ -1100,7 +1100,6 @@ vendor/lib64/libidl.so
 vendor/lib64/libidv.so
 vendor/lib64/libintervmipc.so
 vendor/lib64/liblbs_core.so
-vendor/lib64/libloadalgo_stub.so
 vendor/lib64/liblowi_client.so
 vendor/lib64/liblowi_common.so
 vendor/lib64/libmdmdetect.so
