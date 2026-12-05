@@ -492,7 +492,6 @@ vendor/bin/qsap_sensors
 vendor/etc/init/init.vendor.sensors.rc
 vendor/etc/init/vendor.qsap.sensors.rc
 vendor/etc/init/vendor.qti.hardware.sensorscalibrate-service.rc
-vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/seccomp_policy/qsap_sensors.policy
 vendor/etc/sensors_diag.cfg
 vendor/etc/vintf/manifest/vendor.qti.hardware.sensorscalibrate.xml

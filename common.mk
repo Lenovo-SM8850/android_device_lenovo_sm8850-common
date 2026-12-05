@@ -255,7 +255,8 @@ PRODUCT_PACKAGES += \
 # FastRPC
 PRODUCT_PACKAGES += \
     adsprpcd \
-    cdsprpcd
+    cdsprpcd \
+    sscrpcd
 
 # GPS
 PRODUCT_COPY_FILES += \
