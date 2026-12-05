@@ -73,6 +73,8 @@
     <bool name="config_bluetooth_hfp_inband_ringing_support">true</bool>
     <bool name="config_supportAudioSourceUnprocessed">true</bool>
     <bool name="config_intrusiveNotificationLed">true</bool>
+    <!-- Match the notification light duration on stock -->
+    <integer name="config_notificationLightTimeout">6000</integer>
     <dimen name="rounded_corner_content_padding">12dp</dimen>
     <dimen name="rounded_corner_radius_top">8dp</dimen>
     <dimen name="rounded_corner_radius_bottom">8dp</dimen>
