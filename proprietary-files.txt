@@ -1158,7 +1158,6 @@ vendor/lib64/vendor.qti.hardware.trustedui-V1-ndk.so
 vendor/bin/qsap_sensors
 vendor/etc/init/init.vendor.sensors.rc
 vendor/etc/init/vendor.qsap.sensors.rc
-vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/seccomp_policy/qsap_sensors.policy
 vendor/lib64/libDcfClientSensor.so
 vendor/lib64/libQshQmiIDL.so
