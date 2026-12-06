@@ -1148,7 +1148,6 @@ vendor/lib64/libqti-s3tf.so
 vendor/lib64/libqti-scenariod.so
 vendor/lib64/libqti-util.so
 vendor/lib64/libqti-utils.so
-vendor/lib64/libqtiidentitycredential.so
 vendor/lib64/librcc.so
 vendor/lib64/librcmask.so
 vendor/lib64/libscveCommon.so
