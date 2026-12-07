@@ -305,14 +305,7 @@ vendor/lib64/libtlpd_crypto.so
 vendor/lib64/vendor.qti.hardware.spu-V2-ndk.so
 
 # Secure processor
-vendor/bin/hw/vendor.qti.hardware.secureprocessor
-vendor/etc/init/vendor.qti.hardware.secureprocessor.rc
-vendor/etc/vintf/manifest/vendor.qti.hardware.secureprocessor.xml
 vendor/lib64/libspcom.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.common-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.common-helper.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.config-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.device-V1-ndk.so
 
 # WiFi Display (vendor)
 vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc
