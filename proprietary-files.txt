@@ -285,26 +285,17 @@ vendor/bin/hw/android.hardware.gatekeeper-service-spu-qti
 vendor/bin/hw/android.hardware.security.keymint-service-spu-qti;DISABLE_DEPS
 vendor/bin/hw/android.hardware.weaver-service-spu-qti
 vendor/bin/hw/vendor.qti.hardware.spu-service
-vendor/bin/hw/vendor.qti.hardware.trustedui-aidl-service-qti
-vendor/bin/trusteduilistener
 vendor/etc/android.hardware.security.onekeymint-service-qti.rc
 vendor/etc/avf/early_vms_trusted_vm.xml
 vendor/etc/init/android.hardware.gatekeeper-service-spu-qti.rc
 vendor/etc/init/android.hardware.security.onekeymint-service-qti.rc
 vendor/etc/init/android.hardware.weaver-service-spu-qti.rc
 vendor/etc/init/init.vendor.qti.hardware.spu.service.rc
-vendor/etc/init/trusteduilistener.rc
-vendor/etc/init/vendor.qti.hardware.trustedui-aidl-service-qti.rc
 vendor/etc/vintf/manifest/android.hardware.security.onekeymint-service-qti.xml
 vendor/etc/vintf/manifest/android.hardware.security.secureclock-service-qti.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.trustedui-aidl-service.xml
 vendor/lib64/hw/libqtigatekeeper.so
 vendor/lib64/hw/libspuqtigatekeeper.so
-vendor/lib64/libTrustedInputAIDL.so
-vendor/lib64/libTrustedInputUtils.so
-vendor/lib64/libTrustedUIAIDL.so
 vendor/lib64/libkeymasterdeviceutils.so
-vendor/lib64/libloadtrusteduiapp.so
 vendor/lib64/libqti-qesdk-secure.so
 vendor/lib64/libspukeymint.so;DISABLE_DEPS
 vendor/lib64/libspukeymintdeviceutils.so
@@ -312,7 +303,6 @@ vendor/lib64/libspukeymintprovision.so;DISABLE_DEPS
 vendor/lib64/libspukeymintutils.so
 vendor/lib64/libtlpd_crypto.so
 vendor/lib64/vendor.qti.hardware.spu-V2-ndk.so
-vendor/lib64/vendor.qti.hardware.trustedui-V1-ndk.so
 
 # Secure processor
 vendor/bin/hw/vendor.qti.hardware.secureprocessor
@@ -410,7 +400,6 @@ vendor/lib64/egl/libGLESv1_CM_adreno.so
 vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so
 vendor/lib64/egl/libq3dtools_esx.so
 vendor/lib64/libCB.so
-vendor/lib64/libTUITAVMInterface.so
 vendor/lib64/libadreno_app_profiles.so
 vendor/lib64/libadreno_compiler_cl.so
 vendor/lib64/libadreno_utils.so
