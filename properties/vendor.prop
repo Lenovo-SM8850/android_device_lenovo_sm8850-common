@@ -135,9 +135,6 @@ vendor.power.pasr.enabled=true
 # Security
 ro.crypto.metadata_init_delete_all_keys.enabled=true
 ro.hardware.keystore_desede=true
-vendor.c2pa.service_start=1
-vendor.c2pa_listener.service.enabled=false
-vendor.c2pa_listener.service_start=1
 vendor.gatekeeper.is_security_level_spu=1
 vendor.keymint.retry_timer=5
 vendor.secureprocessor.service_start=1

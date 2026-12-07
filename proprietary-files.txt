@@ -679,7 +679,6 @@ vendor/firmware/haptic_rtp_silk.bin
 # Init
 vendor/etc/init/android.hardware.security.secretkeeper-service-qti.rc
 vendor/etc/init/avf_qcvm_manager.rc
-vendor/etc/init/c2painternetservice.rc
 vendor/etc/init/dataadpl.rc
 vendor/etc/init/dataqti.rc
 vendor/etc/init/dcfd.rc
@@ -704,7 +703,6 @@ vendor/etc/init/tlpd.rc
 vendor/etc/init/vendor.qti.MemHal-service.rc
 vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/init/vendor.qti.hardware.alarm-service.rc
-vendor/etc/init/vendor.qti.hardware.c2pa-aidl-service-qti.rc
 vendor/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc
 vendor/etc/init/vendor.qti.hardware.dsp-service.rc
 vendor/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc
@@ -891,7 +889,6 @@ vendor/etc/qspa/nav_disabled.rc
 vendor/etc/qspa/nsp_disabled.rc
 vendor/etc/sap.conf
 vendor/etc/sec_config
-vendor/etc/seccomp_policy/c2pa_network.policy
 vendor/etc/seccomp_policy/qesdk.policy
 vendor/etc/seccomp_policy/qesdksec.policy
 vendor/etc/seccomp_policy/qms.policy
@@ -899,8 +896,6 @@ vendor/etc/seccomp_policy/qsap_dcfd.policy
 vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy
 vendor/etc/seccomp_policy/wfdhdcphalservice.policy
 vendor/etc/seccomp_policy/wfdvndservice.policy
-vendor/etc/ssg/c2pa_enroll_config.json
-vendor/etc/ssg/c2pa_network_config.json
 vendor/etc/ssg/tz_whitelist.json
 vendor/etc/sv/mldfs/mldfs_dyn.dat
 vendor/etc/sysconfig/cacert-oem-defined-uids.xml
@@ -915,7 +910,6 @@ vendor/lib64/vendor.qti.diaghal-V1-ndk.so
 vendor/lib64/vendor.qti.diaghal@1.0.so
 vendor/lib64/vendor.qti.hardware.alarm-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
-vendor/lib64/vendor.qti.hardware.c2pa-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.cacertaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.capabilityconfigstore-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk.so
@@ -1036,14 +1030,12 @@ system_ext/lib64/libmmosal.so
 system_ext/lib64/libmmparser_lite.so
 system_ext/lib64/vendor.qti.hardware.cacertaidlservice-V1-ndk.so;MODULE_SUFFIX=-system
 vendor/app/CACertService/CACertService.apk
-vendor/bin/C2PAInternetService
 vendor/bin/engine-service
 vendor/bin/hdcp1prov
 vendor/bin/hdcp2p2prov
 vendor/bin/hw/android.hardware.security.secretkeeper-service-qti
 vendor/bin/hw/qconfigservice
 vendor/bin/hw/vendor.qti.hardware.alarm-service
-vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti
 vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service
 vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
 vendor/bin/ipacm-diag
@@ -1239,7 +1231,6 @@ vendor/etc/vintf/manifest/snapdragon_services.xml
 vendor/etc/vintf/manifest/vendor.qti.MemHal.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.c2pa-aidl-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.capabilityconfigstore-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.dsp-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.hexlp-service.xml
