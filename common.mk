@@ -624,11 +624,9 @@ PRODUCT_PACKAGES += \
 
 # WiFi firmware symlinks
 PRODUCT_PACKAGES += \
-    firmware_wlan_kiwi_v2_WCNSS_qcom_cfg.ini_symlink \
     firmware_wlan_kiwi_v2_mac.bin_symlink \
     firmware_wlan_peach_v2_WCNSS_qcom_cfg.ini_symlink \
     firmware_wlan_peach_v2_mac.bin_symlink \
-    firmware_wlan_wcn7750_WCNSS_qcom_cfg.ini_symlink \
     firmware_wlan_wcn7750_mac.bin_symlink \
     firmware_wlanmdsp.otaupdate_symlink
 
