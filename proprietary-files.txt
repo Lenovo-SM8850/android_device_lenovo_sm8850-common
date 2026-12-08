@@ -1411,7 +1411,6 @@ vendor/etc/wifi/CNN_6G_20MHz_MM.tflite
 vendor/etc/wifi/CNN_6G_320MHz_EVM.tflite
 vendor/etc/wifi/CNN_6G_320MHz_MM.tflite
 vendor/etc/wifi/p2p_supplicant_overlay.conf
-vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini
 vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/etc/xtwifi.conf
 vendor/lib64/liblowi_wifihal.so

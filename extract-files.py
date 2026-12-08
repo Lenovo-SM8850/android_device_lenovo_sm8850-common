@@ -82,8 +82,6 @@ def enable_ull_scan_requests(ctx, file, file_path, **kwargs):
 blob_fixups: blob_fixups_user_type = {
     'system_ext/priv-app/WfdService/WfdService.apk': blob_fixup()
         .apktool_patch('blob-patches/WfdService.patch'),
-    ('vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini', 'vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini'): blob_fixup()
-        .call(enable_ull_scan_requests, need_tmp_dir=False),
     'system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml': blob_fixup()
         .regex_replace('<privapp-permissions package="(?:org.codeaurora.dialer|com.android.mms)">[\\s\\S]*?</privapp-permissions>', ''),
     (
