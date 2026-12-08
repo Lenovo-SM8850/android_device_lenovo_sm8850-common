@@ -345,6 +345,9 @@ vendor/lib64/libsnapdragoncolor-manager.so
 vendor/lib64/libtrustedapploader.so
 
 # GNSS location
+system/lib64/vendor.qti.gnss-V8-cpp.so
+system_ext/bin/loc_sys_service
+system_ext/etc/init/loc_sys_service.rc
 vendor/bin/edgnss-daemon
 vendor/bin/hw/android.hardware.gnss-aidl-service-qti
 vendor/bin/loc_launcher
