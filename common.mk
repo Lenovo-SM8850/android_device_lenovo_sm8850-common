@@ -232,7 +232,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.display.demura-service \
-    vendor.qti.hardware.display.snapalloc-impl
+    vendor.qti.hardware.display.snapalloc-impl \
+    wfdvndservice
 
 # Dolby
 $(call inherit-product, hardware/lenovo/dolby/dolby.mk)
