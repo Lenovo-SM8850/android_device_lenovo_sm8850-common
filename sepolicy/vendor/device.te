@@ -1,5 +1,4 @@
 # Lenovo device nodes
 
-type aac_richtap_dev_device, dev_type;
 type lenovo_device, dev_type;
 type oemowninfo_block_device, dev_type;
