@@ -56,6 +56,7 @@ PRODUCT_PACKAGES += \
     libalsautilsv2.vendor \
     libaudiochargerlistener \
     libaudioeffecthal.lenovo \
+    libaudioplatformconverter.qti \
     libbatterylistener \
     libbundleaidl \
     libdev_display \
@@ -520,6 +521,7 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/lenovo \
+    hardware/lenovo/audio/converter \
     hardware/qcom-caf/bootctrl
 
 # Storage
