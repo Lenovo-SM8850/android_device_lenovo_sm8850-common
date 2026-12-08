@@ -45,7 +45,7 @@ on late-fs
 
 
 on post-fs-data
-    # Apply the stock LED permissions after the vendor modules have probed.
+    # Apply the LED permissions after the vendor modules have probed.
     wait_for_prop vendor.all.modules.ready 1
     # Protection ranges saved by earlier firmware survive reflashing; return both to 95-100%.
     write /sys/class/power_supply/battery/protection_setting 95100
@@ -56,6 +56,10 @@ on post-fs-data
     chown system system /sys/class/leds/aw22xxx_led/reg
     chmod 0660 /sys/class/leds/aw22xxx_led/effect
     chmod 0660 /sys/class/leds/aw22xxx_led/reg
+    chown system system /sys/class/leds/vibrator_l/f0_save
+    chown system system /sys/class/leds/vibrator_r/f0_save
+    chmod 0660 /sys/class/leds/vibrator_l/f0_save
+    chmod 0660 /sys/class/leds/vibrator_r/f0_save
     mkdir /mnt/vendor/persist/factory
     mkdir /mnt/vendor/persist/factory/audio
     chmod 0777 /mnt/vendor/persist/factory/audio
@@ -102,21 +106,6 @@ on property:vendor.display.lcd_density=560
 
 on init && property:ro.boot.mode=charger
     mount_all /vendor/etc/charger_fstab.qcom --early
-
-
-on late-init
-    chmod 0666 /sys/class/leds/vibrator_r/activate
-    chmod 0666 /sys/class/leds/vibrator_r/activate_mode
-    chmod 0666 /sys/class/leds/vibrator_r/index
-    chmod 0666 /sys/class/leds/vibrator_r/duration
-    chmod 0666 /sys/class/leds/vibrator_r/gain
-    chmod 0666 /sys/class/leds/vibrator_r/double
-    chmod 0666 /sys/class/leds/vibrator_l/activate
-    chmod 0666 /sys/class/leds/vibrator_l/activate_mode
-    chmod 0666 /sys/class/leds/vibrator_l/index
-    chmod 0666 /sys/class/leds/vibrator_l/duration
-    chmod 0666 /sys/class/leds/vibrator_l/gain
-    chmod 0666 /sys/class/leds/vibrator_l/double
 
 
 on charger

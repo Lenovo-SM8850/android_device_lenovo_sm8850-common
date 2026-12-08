@@ -508,20 +508,7 @@ vendor/lib64/libsnsutils.so
 vendor/lib64/libsuidlookup.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
 
-# Haptic HAL
-vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service.xml:vendor/etc/vintf/manifest/vendor.qti.hardware.vibrator.service-lenovo.xml
-vendor/lib64/libaacvibrator.so
-vendor/lib64/libqtivibratoreffect.so:vendor/lib64/libqtivibratoreffect-lenovo.so;FIX_SONAME
-vendor/lib64/libqtivibratoreffectoffload.so:vendor/lib64/libqtivibratoreffectoffload-lenovo.so;FIX_SONAME
-vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.vibrator.impl.so:vendor/lib64/vendor.qti.hardware.vibrator.impl-lenovo.so;FIX_SONAME
-vendor/lib64/vendor.qti.hardware.vibratorCL.impl.so:vendor/lib64/vendor.qti.hardware.vibratorCL.impl-lenovo.so;FIX_SONAME
-vendor/lib64/vendor.qti.hardware.vibratorOL.impl.so:vendor/lib64/vendor.qti.hardware.vibratorOL.impl-lenovo.so;FIX_SONAME
-vendor/lib64/vendor.qti.hardware.vibratorSel.impl.so:vendor/lib64/vendor.qti.hardware.vibratorSel.impl-lenovo.so;FIX_SONAME
-
 # Haptic waveforms
-odm/etc/aac_richtap_l.config
-odm/etc/aac_richtap_r.config
 vendor/etc/acdbdata/haptics_data/click.pcm
 vendor/etc/acdbdata/haptics_data/double_click.pcm
 vendor/etc/acdbdata/haptics_data/heavy_click.pcm
