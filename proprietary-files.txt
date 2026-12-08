@@ -1029,7 +1029,6 @@ vendor/bin/subsystem_ramdump
 vendor/bin/tftp_server
 vendor/bin/time_daemon
 vendor/bin/vendor.qti.qspmhal-service
-vendor/bin/wfdvndservice
 vendor/bin/xtra-daemon
 vendor/lib64/com.qualcomm.qti.cslcustomhw.so
 vendor/lib64/hw/mbedtls_qti.so
