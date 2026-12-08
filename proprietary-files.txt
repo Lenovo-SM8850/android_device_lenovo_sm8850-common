@@ -223,11 +223,9 @@ vendor/lib64/libdolbyproxyandroid.so
 vendor/lib64/libdolbyui.so
 
 # ADSP
-vendor/lib64/libadsp_default_listener.so
 vendor/lib64/libadsprpc.so
 
 # CDSP
-vendor/lib64/libcdsp_default_listener.so
 vendor/lib64/libcdsprpc.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so

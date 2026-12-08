@@ -258,6 +258,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     adsprpcd \
     cdsprpcd \
+    libadsp_default_listener \
+    libcdsp_default_listener \
     sscrpcd
 
 # GPS
