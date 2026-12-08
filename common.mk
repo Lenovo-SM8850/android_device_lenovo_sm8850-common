@@ -447,6 +447,10 @@ PRODUCT_PACKAGES += \
     LenovoPen
 
 # Perf
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/perf/perfconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfconfigstore.xml \
+    $(LOCAL_PATH)/configs/perf/qapeconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/qapeconfigstore.xml
+
 # system_ext HIDL interfaces needed by the perf client dlopened from gppservice
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.perf@2.0 \
