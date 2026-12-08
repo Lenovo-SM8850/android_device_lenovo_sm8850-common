@@ -651,8 +651,6 @@ vendor/firmware/haptic_rtp_silk.bin
 # Init
 vendor/etc/init/android.hardware.security.secretkeeper-service-qti.rc
 vendor/etc/init/avf_qcvm_manager.rc
-vendor/etc/init/dataadpl.rc
-vendor/etc/init/dataqti.rc
 vendor/etc/init/dcfd.rc
 vendor/etc/init/dlsc.rc
 vendor/etc/init/init.qt-service.rc
@@ -1022,7 +1020,6 @@ vendor/bin/qguard
 vendor/bin/qms
 vendor/bin/qsap_dcfd
 vendor/bin/qt-service
-vendor/bin/qti
 vendor/bin/rmt_storage
 vendor/bin/slim_daemon
 vendor/bin/snapdragon_services
@@ -1108,7 +1105,6 @@ vendor/lib64/libperipheral_client.so
 vendor/lib64/libplatformconfig.so
 vendor/lib64/libqasr.so
 vendor/lib64/libqcbor.so
-vendor/lib64/libqcmaputils.so
 vendor/lib64/libqesdk2_0.so
 vendor/lib64/libqesdk_manager.so
 vendor/lib64/libqesdoem_query_sys.so

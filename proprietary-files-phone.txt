@@ -38,6 +38,7 @@ system_ext/lib64/vendor.qti.imsrtpservice@3.1.so;MODULE=vendor.qti.imsrtpservice
 vendor/app/CneApp/CneApp.apk;REQUIRED=CneApp.libvndfwk_detect_jni.qti_vendor_symlink
 vendor/app/IWlanService/IWlanService.apk
 vendor/app/TxPwrAdmin/TxPwrAdmin.apk
+vendor/bin/qti
 vendor/etc/cne/mwqem.conf
 vendor/etc/cne/profileMwqem.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml
@@ -79,6 +80,8 @@ vendor/etc/default-permissions/com.qualcomm.qti.cne.xml
 vendor/etc/default-permissions/vendor.qti.data.txpwradmin.xml
 vendor/etc/dpm_vndr/vendor.dpm.conf
 vendor/etc/init/cnd.rc
+vendor/etc/init/dataadpl.rc
+vendor/etc/init/dataqti.rc
 vendor/etc/init/ims-dataservice-daemon.rc
 vendor/etc/init/ims_rtp_daemon.rc
 vendor/etc/init/imsdaemon.rc
@@ -95,6 +98,7 @@ vendor/lib64/libCneAppJni.so
 vendor/lib64/libTxPwrJni.so
 vendor/lib64/libWlanServiceJni.so
 vendor/lib64/libcneoplookup.so
+vendor/lib64/libqcmaputils.so
 vendor/lib64/vendor.qti.hardware.data.iwlandata-V3-ndk.so
 vendor/lib64/vendor.qti.hardware.dpmaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk.so
