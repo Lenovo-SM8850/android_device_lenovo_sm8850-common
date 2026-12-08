@@ -297,6 +297,9 @@ vendor/etc/init/android.hardware.gatekeeper-service-qti.rc
 vendor/etc/vintf/manifest/android.hardware.gatekeeper-service-qti.xml
 
 # GNSS location
+system/lib64/vendor.qti.gnss-V8-cpp.so
+system_ext/bin/loc_sys_service
+system_ext/etc/init/loc_sys_service.rc
 vendor/bin/edgnss-daemon
 vendor/bin/hw/android.hardware.gnss-aidl-service-qti
 vendor/bin/loc_launcher
