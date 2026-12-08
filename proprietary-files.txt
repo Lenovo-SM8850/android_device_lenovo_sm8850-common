@@ -858,7 +858,6 @@ vendor/bin/hdcp2p2prov
 vendor/bin/hw/android.hardware.security.secretkeeper-service-qti
 vendor/bin/hw/qconfigservice
 vendor/bin/hw/vendor.qti.hardware.alarm-service
-vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
 vendor/bin/ipacm-diag
 vendor/bin/irsc_util
 vendor/bin/mlid
