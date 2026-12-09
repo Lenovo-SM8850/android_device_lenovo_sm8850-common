@@ -62,16 +62,10 @@
     <integer name="config_nightDisplayColorTemperatureDefault">5040</integer>
     <integer name="config_nightDisplayColorTemperatureMin">4000</integer>
     <integer name="config_safe_media_volume_usb_mB">-1400</integer>
-    <bool name="config_showNavigationBar">true</bool>
-    <bool name="config_setColorTransformAccelerated">true</bool>
     <bool name="config_dreamsEnabledByDefault">false</bool>
-    <bool name="config_wifiDisplaySupportsProtectedBuffers">true</bool>
-    <bool name="config_unplugTurnsOnScreen">true</bool>
-    <bool name="config_hotswapCapable">true</bool>
     <bool name="config_keyguardUserSwitcher">true</bool>
     <bool name="config_bluetooth_le_peripheral_mode_supported">true</bool>
     <bool name="config_bluetooth_hfp_inband_ringing_support">true</bool>
-    <bool name="config_supportAudioSourceUnprocessed">true</bool>
     <bool name="config_intrusiveNotificationLed">true</bool>
     <dimen name="rounded_corner_content_padding">12dp</dimen>
     <dimen name="rounded_corner_radius_top">8dp</dimen>
@@ -79,7 +73,6 @@
     <dimen name="rounded_corner_radius_adjustment">25px</dimen>
     <integer name="config_autoBrightnessBrighteningLightDebounce">2000</integer>
     <integer name="config_autoBrightnessDarkeningLightDebounce">3000</integer>
-    <bool name="config_automatic_brightness_available">true</bool>
     <string name="config_displayLightSensorType" translatable="false">defaultlightsensor</string>
     <integer-array name="config_availableColorModes">
         <item>257</item>
