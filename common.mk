@@ -234,6 +234,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.display.demura-service \
     vendor.qti.hardware.display.snapalloc-impl \
+    wfdservice64 \
     wfdvndservice
 
 # Dolby
