@@ -607,7 +607,6 @@ vendor/lib64/libsv.so
 vendor/lib64/libsvswcpu.so
 
 # Modem
-vendor/bin/nicmd
 vendor/etc/data/nicm_config.xml
 vendor/etc/data/tlpd_oem_config.xml
 vendor/etc/init/nicmd.rc
