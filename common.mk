@@ -234,6 +234,7 @@ PRODUCT_PACKAGES += \
     init.qti.display_boot.sh \
     libfilefinder \
     mapper.qti \
+    ppd \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.display.demura-service \

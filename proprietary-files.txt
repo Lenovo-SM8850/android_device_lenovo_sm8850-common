@@ -857,7 +857,6 @@ vendor/bin/irsc_util
 vendor/bin/mlid
 vendor/bin/pm-proxy
 vendor/bin/pm-service
-vendor/bin/ppd
 vendor/bin/qesdk-manager
 vendor/bin/qesdk-secmanager
 vendor/bin/qms
