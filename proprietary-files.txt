@@ -930,7 +930,6 @@ vendor/lib64/libqesdoem_query_sys.so
 vendor/lib64/libqisl.so
 vendor/lib64/libqlmclient_dyn.so
 vendor/lib64/libqms.so
-vendor/lib64/libqrtr.so
 vendor/lib64/libqrtrclient.so
 vendor/lib64/libqsocket.so
 vendor/lib64/libqspm-mem-utils-vendor.so

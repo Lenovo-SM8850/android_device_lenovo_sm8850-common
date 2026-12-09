@@ -513,6 +513,7 @@ PRODUCT_PACKAGES += \
 
 # Runtime libraries
 PRODUCT_PACKAGES += \
+    libqrtr \
     vendor.qti.hardware.paleventnotifier-V3-ndk.vendor
 
 # Sensors
