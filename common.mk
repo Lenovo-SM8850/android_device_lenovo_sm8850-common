@@ -370,7 +370,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     IPACM_Filter_cfg.xml \
     IPACM_cfg.xml \
-    ipacm
+    ipacm \
+    ipacm-diag
 
 # Kernel
 PRODUCT_COPY_FILES += \
