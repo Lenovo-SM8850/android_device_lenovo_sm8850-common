@@ -455,7 +455,8 @@ PRODUCT_PACKAGES += \
 # Perf
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.servicetrackeraidl-service \
-    vendor.qti.qspmhal-V1-ndk.vendor
+    vendor.qti.qspmhal-V1-ndk.vendor \
+    vendor.qti.qspmhal-service
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/perf/perfconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfconfigstore.xml \
