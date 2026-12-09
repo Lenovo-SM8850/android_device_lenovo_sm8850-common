@@ -98,8 +98,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     'vendor/etc/seccomp_policy/qsap_qapeservice.policy': blob_fixup()
         .add_line_if_missing('lseek: 1'),
-    'vendor/bin/hw/vendor.qti.media.c2audio@1.0-service': blob_fixup()
-        .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so'),
     (
         'vendor/bin/poweropt-service',
         'vendor/bin/qsap_mpamsvc',
@@ -123,11 +121,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'vendor/lib64/libqcodec2_v4l2codec.so': blob_fixup()
         .patch_file('blob-patches/libqcodec2_v4l2codec.py'),
-    (
-        'vendor/etc/vintf/manifest/c2_manifest_vendor.xml',
-        'vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml',
-    ): blob_fixup()
-        .regex_replace(r'(\s*)(<name>android.hardware.media.c2</name>)(?:\s*<version>\d+</version>)?', r'\1\2\1<version>2</version>'),
     'vendor/etc/vintf/manifest/qms-saidl.xml': blob_fixup()
         .regex_replace(r'\s*<hal format="aidl">\s*<name>vendor\.qti\.data\.dmapconsent</name>\s*<version>2</version>\s*<fqname>IService/default</fqname>\s*</hal>', ''),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
@@ -135,8 +128,6 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('lseek: 1'),
     'vendor/lib64/libcamxdumpinforecorder.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
-    'vendor/bin/hw/vendor.qti.media.c2@1.0-service': blob_fixup()
-        .replace_needed('android.hardware.media.c2-V1-ndk.so', 'android.hardware.media.c2-V2-ndk.so'),
     'vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini': blob_fixup()
         .call(enable_ull_scan_requests, need_tmp_dir=False),
     'vendor/lib64/camera/components/com.qti.node.dewarp.so': blob_fixup()
