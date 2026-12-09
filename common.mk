@@ -38,6 +38,10 @@ PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
 # AAPT
 PRODUCT_AAPT_CONFIG := normal large xlarge
 
+# Alarm
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.alarm-service
+
 # Audio
 PRODUCT_PACKAGES += \
     android.hardware.audio.common-V1-ndk.vendor \
