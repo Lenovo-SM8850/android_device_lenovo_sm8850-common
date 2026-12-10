@@ -215,7 +215,6 @@ vendor/lib64/libsnapdragoncolor-manager.so
 
 # Dolby audio
 vendor/bin/hw/vendor.dolby.dms.service
-vendor/bin/hw/vendor.dolby.media.c2-default-service-dax
 vendor/etc/init/dms-service.rc
 vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc
 vendor/etc/vintf/manifest/dms-service.xml
