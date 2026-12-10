@@ -227,7 +227,6 @@ vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 system/lib64/libdolbyeffect.so
 system/lib64/libdolbyui.so;MODULE_SUFFIX=-system
 vendor/bin/hw/dvs-aidl-service
-vendor/bin/hw/vendor.dolby.media.c2-service-vision
 vendor/etc/init/dvs-aidl-service.rc
 vendor/etc/init/vendor.dolby.media.c2-service-vision.rc
 vendor/etc/media_codecs_dolby_audio.xml
