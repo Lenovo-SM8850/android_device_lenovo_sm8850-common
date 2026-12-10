@@ -711,7 +711,6 @@ vendor/etc/public.libraries.txt
 vendor/etc/qspa/nav_disabled.rc
 vendor/etc/qspa/nsp_disabled.rc
 vendor/etc/sap.conf
-vendor/etc/sec_config
 vendor/etc/seccomp_policy/qesdk.policy
 vendor/etc/seccomp_policy/qesdksec.policy
 vendor/etc/seccomp_policy/qms.policy
@@ -853,7 +852,6 @@ vendor/bin/hdcp1prov
 vendor/bin/hdcp2p2prov
 vendor/bin/hw/android.hardware.security.secretkeeper-service-qti
 vendor/bin/hw/qconfigservice
-vendor/bin/irsc_util
 vendor/bin/mlid
 vendor/bin/pm-proxy
 vendor/bin/pm-service
