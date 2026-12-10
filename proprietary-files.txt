@@ -854,7 +854,6 @@ vendor/lib64/com.qualcomm.qti.cslcustomhw.so
 vendor/lib64/hw/mbedtls_qti.so
 vendor/lib64/hw/vendor.qti.hardware.bttpi-impl.so
 vendor/lib64/hw/vendor.qti.hardware.fm-impl.so
-vendor/lib64/hw/vendor.qti.hardware.servicetrackeraidl-impl.so
 vendor/lib64/lib-rtpcommon.so
 vendor/lib64/libAVFVirtClientInterface.so
 vendor/lib64/libAlacSwDec.so
