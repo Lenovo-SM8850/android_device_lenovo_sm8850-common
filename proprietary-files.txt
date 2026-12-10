@@ -512,7 +512,6 @@ vendor/etc/init/init.spdaemon.rc
 vendor/etc/init/init.time_daemon.rc
 vendor/etc/init/ipacm-diag.rc
 vendor/etc/init/loc-launcher.rc
-vendor/etc/init/nvram_cc.rc
 vendor/etc/init/port-bridge.rc
 vendor/etc/init/qconfig.rc
 vendor/etc/init/qesdk-manager.rc

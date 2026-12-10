@@ -5,9 +5,6 @@ persist.vendor.lenovo.mirror             u:object_r:vendor_cam_prop:s0
 vendor.camera.superportraitvideo.enable  u:object_r:vendor_cam_prop:s0
 vendor.camera.superportraitvideo.level   u:object_r:vendor_cam_prop:s0
 
-# First boot
-persist.odm.firstboot  u:object_r:vendor_firstboot_prop:s0
-
 # Vibrator
 persist.vendor.vibrate.pkg       u:object_r:vendor_persist_vibrator_prop:s0
 persist.vendor.disable.vibrator  u:object_r:vendor_persist_vibrator_prop:s0
