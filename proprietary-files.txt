@@ -663,10 +663,6 @@ vendor/etc/init/feature_enabler_client.rc
 vendor/etc/init/poweropt-service.rc
 vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc
 vendor/etc/init/vendor.qti.syshealthmon-service.rc
-vendor/etc/lm/PinnerFeature.xml
-vendor/etc/lm/PreKillFeature.xml
-vendor/etc/lm/PrefAppsFeature.xml
-vendor/etc/lm/ProCompFeature.xml
 vendor/etc/mpam/MPAMOptConfig.xml
 vendor/etc/seccomp_policy/qsap_mpamsvc.policy
 vendor/etc/seccomp_policy/syshealthmon.policy
@@ -676,7 +672,6 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.perf2.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml
 vendor/etc/vintf/manifest/vendor.qti.syshealthmon-service.xml
 vendor/lib64/libgamepoweroptfeature.so
-vendor/lib64/libmemperfd.so
 vendor/lib64/libperf-thermalprovider.so
 vendor/lib64/libperfconfig.so
 vendor/lib64/libperfioctl.so
@@ -694,9 +689,6 @@ vendor/etc/avf/early_vms_oem_vm.xml
 vendor/etc/bpf/qmsUidStats.o
 vendor/etc/cgroups.json
 vendor/etc/gpfspath_oem_config.xml
-vendor/etc/lm/prekill/prekill_2GB.data
-vendor/etc/lm/prekill/prekill_4GB.data
-vendor/etc/lm/prekill/prekill_6GB.data
 vendor/etc/lowi.conf
 vendor/etc/models/acd/conv_detection.eai
 vendor/etc/models/acd/environment.eai
@@ -913,7 +905,6 @@ vendor/lib64/liblowi_client.so
 vendor/lib64/liblowi_common.so
 vendor/lib64/libmdmdetect.so
 vendor/lib64/libmemutils.so
-vendor/lib64/libmeters-ns.so
 vendor/lib64/libminkipcbinder_vendor.so
 vendor/lib64/libmmosal_vendor.so
 vendor/lib64/libmmrtpdecoder_vendor.so
@@ -1034,7 +1025,6 @@ vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml
 
 # Power and perf
 vendor/lib64/libperfdb.so
-vendor/lib64/libqti-perfextn-intf.so
 
 # Power off alarm
 system_ext/app/PowerOffAlarm/PowerOffAlarm.apk
@@ -1247,16 +1237,10 @@ vendor/lib64/libdscaalgo.so;DISABLE_DEPS
 vendor/lib64/libhwlispcffdump.so;DISABLE_DEPS
 vendor/lib64/libjnihelper.so
 vendor/lib64/libjpege.so;DISABLE_DEPS
-vendor/lib64/liblearningmodule.so
-vendor/lib64/liblmutils-ns.so
 vendor/lib64/libmctfengine_stub.so;DISABLE_DEPS
-vendor/lib64/libmeters.so
 vendor/lib64/libmfec.so;DISABLE_DEPS
 vendor/lib64/libmlremosaicengine.so;DISABLE_DEPS
 vendor/lib64/libois_channel_stub.so;DISABLE_DEPS
-vendor/lib64/libpinner.so
-vendor/lib64/libprefapps.so
-vendor/lib64/libprocomp.so
 vendor/lib64/libproj_sot.so;DISABLE_DEPS
 vendor/lib64/libqti-appclassifier.so
 vendor/lib64/libqti-lllite.so
