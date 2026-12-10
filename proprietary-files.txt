@@ -1070,7 +1070,6 @@ vendor/lib64/libspcom.so
 
 # Security
 vendor/apex/com.google.android.widevine-13130248.apex
-vendor/bin/hw/android.hardware.gatekeeper-service-spu-qti
 vendor/bin/hw/android.hardware.security.keymint-service-spu-qti;DISABLE_DEPS
 vendor/bin/hw/android.hardware.weaver-service-spu-qti
 vendor/etc/android.hardware.security.onekeymint-service-qti.rc
