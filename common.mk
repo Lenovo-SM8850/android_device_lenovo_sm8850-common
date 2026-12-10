@@ -40,6 +40,7 @@ PRODUCT_AAPT_CONFIG := normal large xlarge
 
 # Alarm
 PRODUCT_PACKAGES += \
+    power_off_alarm \
     vendor.qti.hardware.alarm-service
 
 # Audio
