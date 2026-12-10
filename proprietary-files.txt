@@ -1086,7 +1086,6 @@ vendor/lib64/hw/libspuqtigatekeeper.so
 vendor/lib64/libqti-qesdk-secure.so
 vendor/lib64/libspukeymint.so;DISABLE_DEPS
 vendor/lib64/libspukeymintdeviceutils.so
-vendor/lib64/libspukeymintprovision.so;DISABLE_DEPS
 vendor/lib64/libspukeymintutils.so
 vendor/lib64/libtlpd_crypto.so
 
