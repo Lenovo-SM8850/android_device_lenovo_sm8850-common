@@ -541,6 +541,10 @@ PRODUCT_SOONG_NAMESPACES += \
 # Storage
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
+# Subsystem restart
+PRODUCT_PACKAGES += \
+    ssr_setup
+
 # Sysconfig
 PRODUCT_PACKAGES += \
     preinstalled-packages-lenovo.xml
