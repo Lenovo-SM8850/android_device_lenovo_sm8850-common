@@ -667,12 +667,6 @@ service profiler_daemon /system/bin/profiler_daemon
     group root
     disabled
 
-service vendor.ssr_diag /system/vendor/bin/ssr_diag
-    class late_start
-    user system
-    group system
-    disabled
-
 service vm_bms /vendor/bin/vm_bms
     user root
     group root

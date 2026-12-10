@@ -863,7 +863,6 @@ vendor/bin/qt-service
 vendor/bin/rmt_storage
 vendor/bin/slim_daemon
 vendor/bin/snapdragon_services
-vendor/bin/ssr_diag
 vendor/bin/ssr_setup
 vendor/bin/subsystem_ramdump
 vendor/bin/tftp_server
