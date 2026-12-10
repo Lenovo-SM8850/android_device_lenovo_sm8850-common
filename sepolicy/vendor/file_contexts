@@ -3,9 +3,6 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.face@(1|4)\.0-service        u:object_r:vendor_biometricsface_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.face@(1|4)\.0-service\.face  u:object_r:vendor_biometricsface_exec:s0
 
-# Init shell scripts
-/(vendor|system/vendor)/bin/profile_config_service.sh  u:object_r:vendor_qti_init_shell_exec:s0
-
 # Data
 /data/vendor/newlog(/.*)?      u:object_r:zuk_logd_file:s0
 /data/vendor/qtvm_dtbo(/.*)?   u:object_r:vendor_vm_data_file:s0
