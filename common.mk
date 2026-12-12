@@ -589,6 +589,7 @@ PRODUCT_PACKAGES += \
 
 # Time services
 PRODUCT_PACKAGES += \
+    libtime_genoff \
     TimeService
 
 # Touch

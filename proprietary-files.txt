@@ -900,7 +900,6 @@ vendor/lib64/libtensorflowlite_c_qcom.so
 vendor/lib64/libtestutils.so
 vendor/lib64/libtflite_fd.so
 vendor/lib64/libthreadutils.so
-vendor/lib64/libtime_genoff.so
 vendor/lib64/libtinyxml2_1.so
 vendor/lib64/libtlpd.so
 vendor/lib64/libtlpd_internal.so
