@@ -233,7 +233,6 @@ vendor/lib64/libdolbyproxyandroid.so
 vendor/lib64/libdolbyui.so
 
 # DSP
-vendor/bin/dspservice
 vendor/etc/acdbdata/ffv_models/hk01b_relu_eAI_5.6_eNPU_V6_adsp_i.pmd
 
 # DSP modules
@@ -506,7 +505,6 @@ vendor/etc/init/snapdragon_services.rc
 vendor/etc/init/tlpd.rc
 vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/init/vendor.qti.hardware.alarm-service.rc
-vendor/etc/init/vendor.qti.hardware.dsp-service.rc
 vendor/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc
 vendor/etc/init/vendor.qti.rmt_storage.rc
@@ -954,7 +952,6 @@ vendor/etc/vintf/manifest/qms-saidl.xml
 vendor/etc/vintf/manifest/snapdragon_services.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.dsp-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.hexlp-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.minkipcbinder-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml

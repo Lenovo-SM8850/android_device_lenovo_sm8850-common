@@ -268,6 +268,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     adsprpcd \
     cdsprpcd \
+    dspservice \
     libadsp_default_listener \
     libcdsp_default_listener \
     sscrpcd \
