@@ -270,7 +270,8 @@ PRODUCT_PACKAGES += \
     cdsprpcd \
     libadsp_default_listener \
     libcdsp_default_listener \
-    sscrpcd
+    sscrpcd \
+    vendor.qti.hardware.dsp-V1-ndk
 
 # Gatekeeper
 PRODUCT_PACKAGES += \
