@@ -432,6 +432,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libqc2audio_platform \
     libqcodec2_hooks \
+    vendor.qti.hardware.qconfig-V1-ndk \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service
 
