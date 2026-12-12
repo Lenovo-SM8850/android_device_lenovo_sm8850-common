@@ -579,6 +579,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti
 
+# Time services
+PRODUCT_PACKAGES += \
+    TimeService
+
 # Touch
 PRODUCT_PACKAGES += \
     LenovoTouchscreenRotation \
