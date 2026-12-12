@@ -497,7 +497,6 @@ vendor/etc/init/init.spdaemon.rc
 vendor/etc/init/init.time_daemon.rc
 vendor/etc/init/ipacm-diag.rc
 vendor/etc/init/loc-launcher.rc
-vendor/etc/init/qconfig.rc
 vendor/etc/init/qesdk-manager.rc
 vendor/etc/init/qesdk-secmanager.rc
 vendor/etc/init/qms.rc
@@ -791,7 +790,6 @@ vendor/bin/engine-service
 vendor/bin/hdcp1prov
 vendor/bin/hdcp2p2prov
 vendor/bin/hw/android.hardware.security.secretkeeper-service-qti
-vendor/bin/hw/qconfigservice
 vendor/bin/mlid
 vendor/bin/pm-service
 vendor/bin/qesdk-manager
@@ -960,7 +958,6 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.dsp-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.hexlp-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.minkipcbinder-service.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml
 vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml
 
