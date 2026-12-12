@@ -510,7 +510,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/power/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
 
 PRODUCT_PACKAGES += \
-    android.hardware.power-service-qti
+    android.hardware.power-service-qti \
+    vendor.qti.syshealthmon-V1-ndk
 
 $(call soong_config_set,qtipower,mode_ext_lib,//hardware/lenovo:power-ext-lenovo)
 $(call soong_config_set,qtipower,tap_to_wake_node,/proc/gesture_mode)

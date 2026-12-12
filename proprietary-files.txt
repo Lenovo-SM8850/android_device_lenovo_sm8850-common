@@ -632,7 +632,6 @@ vendor/lib64/vendor.qti.hardware.perf2-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.power.powermodule-V1-ndk.so
 vendor/lib64/vendor.qti.memory.pasrmanager-V1-ndk.so
 vendor/lib64/vendor.qti.qccsyshal_aidl-V1-ndk.so
-vendor/lib64/vendor.qti.syshealthmon-V1-ndk.so
 
 # Platform configuration
 vendor/etc/avf/early_vms_oem_vm.xml
