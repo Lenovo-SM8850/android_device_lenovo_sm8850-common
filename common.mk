@@ -474,6 +474,7 @@ PRODUCT_PACKAGES += \
 
 # Perf
 PRODUCT_PACKAGES += \
+    libq-perflog \
     vendor.qti.hardware.servicetrackeraidl-impl \
     vendor.qti.hardware.servicetrackeraidl-service \
     vendor.qti.qspmhal-V1-ndk.vendor \
