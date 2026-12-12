@@ -511,6 +511,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.power-service-qti \
+    vendor.qti.hardware.power.powermodule-V1-ndk \
     vendor.qti.syshealthmon-V1-ndk
 
 $(call soong_config_set,qtipower,mode_ext_lib,//hardware/lenovo:power-ext-lenovo)
