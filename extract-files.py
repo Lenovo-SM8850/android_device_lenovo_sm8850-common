@@ -128,6 +128,15 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('lseek: 1'),
     'vendor/lib64/libcamxdumpinforecorder.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
+    'vendor/etc/sensors/config/json.lst': blob_fixup()
+        .regex_replace(r'(?m)^molokai_[a-z0-9_]+\.json(?:\r?\n|$)', '')
+        .regex_replace(
+            r'(?m)^(?:alana_(?:fcal_mmc56x3x|tmd3765)_0|kaanapali_(?:default_sensors|'
+            r'fcal_mmc56x3x_0|hdk_(?:bu52053nvx|mmc56x3x|sx932x|tmd3765)_0|'
+            r'(?:hdk|mtp|vertigo)_lsm6dsv_[01]|lsm6dsv_1|(?:mtp|vertigo)_mmc56x3x_0|'
+            r'sht4x_0|tmd3765_0)|qsh_camera_(?:(?:common|ov32c4c_4)_sm8845|'
+            r'imx688_6(?:_actuator)?))\.json(?:\r?\n|$)', ''
+        ),
     'vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini': blob_fixup()
         .call(enable_ull_scan_requests, need_tmp_dir=False),
     'vendor/lib64/camera/components/com.qti.node.dewarp.so': blob_fixup()
