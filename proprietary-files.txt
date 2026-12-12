@@ -576,7 +576,6 @@ vendor/lib64/libqcodec2_basecodec.so
 vendor/lib64/libqcodec2_core.so;DISABLE_DEPS
 vendor/lib64/libqcodec2_cvpfilter.so
 vendor/lib64/libqcodec2_filterbase.so
-vendor/lib64/libqcodec2_hooks.so
 vendor/lib64/libqcodec2_imgtxrfilter.so
 vendor/lib64/libqcodec2_platform.so
 vendor/lib64/libqcodec2_streaminteg_filter.so
