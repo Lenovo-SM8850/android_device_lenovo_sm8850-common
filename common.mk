@@ -40,6 +40,7 @@ PRODUCT_AAPT_CONFIG := normal large xlarge
 
 # Alarm
 PRODUCT_PACKAGES += \
+    PowerOffAlarm \
     power_off_alarm \
     vendor.qti.hardware.alarm-V1-ndk \
     vendor.qti.hardware.alarm-impl \
