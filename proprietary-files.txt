@@ -629,7 +629,6 @@ vendor/etc/vintf/manifest/vendor.qti.syshealthmon-service.xml
 vendor/lib64/libgamepoweroptfeature.so
 vendor/lib64/libperf-thermalprovider.so
 vendor/lib64/libperfconfig.so
-vendor/lib64/libperfioctl.so
 vendor/lib64/libqti-perfd-client.so
 vendor/lib64/libqti-perfd.so
 vendor/lib64/vendor.qti.hardware.perf2-V1-ndk.so

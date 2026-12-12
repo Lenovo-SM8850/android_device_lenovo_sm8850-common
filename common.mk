@@ -475,6 +475,7 @@ PRODUCT_PACKAGES += \
 
 # Perf
 PRODUCT_PACKAGES += \
+    libperfioctl \
     libq-perflog \
     vendor.qti.hardware.servicetrackeraidl-impl \
     vendor.qti.hardware.servicetrackeraidl-service \
