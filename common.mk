@@ -419,6 +419,7 @@ PRODUCT_PACKAGES += \
     vendor.lineage.livedisplay-service.sdm
 
 $(call soong_config_set_bool,livedisplay_sdm,enable_dm,false)
+$(call soong_config_set_bool,livedisplay_sdm,restore_mode_pa,true)
 
 # Media
 PRODUCT_COPY_FILES += \
