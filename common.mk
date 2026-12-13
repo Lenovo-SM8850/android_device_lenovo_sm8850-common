@@ -587,6 +587,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     nicmd
 
+ifneq ($(TARGET_IS_TABLET),true)
+PRODUCT_PACKAGES += \
+    qcrilNrDb_vendor
+endif
+
 # Thermal
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti \
