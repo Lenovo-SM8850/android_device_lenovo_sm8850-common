@@ -269,6 +269,7 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,renderengine,dvs_adapter,true)
 
 # Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
 $(call inherit-product, hardware/lenovo/dolby/dolby.mk)
 
 # DRM
@@ -504,7 +505,6 @@ DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 
 PRODUCT_PACKAGES += \
     BtHelperResOverlayCommon \
-    DolbyVisionServiceResOverlayCommon \
     FrameworksResOverlayCommon \
     FrameworksResTargetCommon \
     LunarisDolbyResOverlayCommon \
