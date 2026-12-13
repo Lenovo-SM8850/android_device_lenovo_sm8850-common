@@ -588,7 +588,8 @@ PRODUCT_PACKAGES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
-    android.hardware.thermal-service.qti
+    android.hardware.thermal-service.qti \
+    libqpt
 
 # Time services
 PRODUCT_PACKAGES += \
