@@ -476,7 +476,8 @@ PRODUCT_PACKAGES += \
 
 # Pen
 PRODUCT_PACKAGES += \
-    LenovoPen
+    LenovoPen \
+    vendor.lineage.accessories-service.lenovo
 
 # Perf
 PRODUCT_PACKAGES += \
