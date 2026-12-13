@@ -654,7 +654,7 @@ PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.lenovo
 
 # VINTF
-DEVICE_MANIFEST_FILE := $(LENOVO_DEVICE_MANIFEST_FILES) $(LOCAL_PATH)/vintf/manifest_canoe.xml
+DEVICE_MANIFEST_FILE := $(LOCAL_PATH)/vintf/manifest_canoe.xml
 ODM_MANIFEST_FILES := $(LOCAL_PATH)/vintf/bluetooth_audio.xml
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
