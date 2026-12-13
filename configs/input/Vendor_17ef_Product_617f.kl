@@ -7,8 +7,10 @@
 key usage 0x0c0600   STYLUS_BUTTON_TAIL
 # Double click goes to the focused app.
 key usage 0x0c0601   MACRO_1
-# 0x0c0602 Triple click: no system action yet.
-# 0x0c0603 Long click: no system action yet.
+# Triple click and long click
+key usage 0x0c0602   MACRO_2
+key usage 0x0c0603   MACRO_3
 # Press-and-tap also opens the default notes app.
 key usage 0x0c0604   STYLUS_BUTTON_TAIL
-# 0x0c0605 Bluetooth disconnect notice: no system action yet.
+# Bluetooth disconnect notice
+key usage 0x0c0605   MACRO_4
