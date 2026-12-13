@@ -610,7 +610,6 @@ vendor/bin/hw/vendor.qti.hardware.perf2-hal-service
 vendor/bin/poweropt-service
 vendor/bin/qsap_mpamsvc
 vendor/bin/vendor.qti.syshealthmon-service
-vendor/etc/init/android.hardware.powerstats-service.rc
 vendor/etc/init/feature_enabler_client.rc
 vendor/etc/init/poweropt-service.rc
 vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc
@@ -618,7 +617,6 @@ vendor/etc/init/vendor.qti.syshealthmon-service.rc
 vendor/etc/mpam/MPAMOptConfig.xml
 vendor/etc/seccomp_policy/qsap_mpamsvc.policy
 vendor/etc/seccomp_policy/syshealthmon.policy
-vendor/etc/vintf/manifest/android.hardware.powerstats-service.xml
 vendor/etc/vintf/manifest/qspa/qspa-nav.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.perf2.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml

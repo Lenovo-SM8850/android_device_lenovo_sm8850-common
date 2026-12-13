@@ -511,6 +511,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.power-service-qti \
+    android.hardware.powerstats-service.lenovo \
     vendor.qti.hardware.power.powermodule-V1-ndk \
     vendor.qti.syshealthmon-V1-ndk
 
