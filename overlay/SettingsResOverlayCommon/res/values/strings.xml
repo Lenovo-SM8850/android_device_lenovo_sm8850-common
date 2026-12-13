@@ -5,4 +5,5 @@
 <resources>
     <string name="color_mode_option_vibrant_canoe">Vibrant</string>
     <string name="color_mode_option_standard_canoe">Standard</string>
+    <string name="show_stylus_pointer_icon">Show pointer when pen hovers over screen</string>
 </resources>
