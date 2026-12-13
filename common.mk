@@ -482,6 +482,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libperfioctl \
     libq-perflog \
+    libqape_oem_ext \
     vendor.qti.hardware.servicetrackeraidl-impl \
     vendor.qti.hardware.servicetrackeraidl-service \
     vendor.qti.qspmhal-V1-ndk.vendor \
