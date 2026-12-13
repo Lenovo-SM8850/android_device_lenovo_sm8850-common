@@ -11,7 +11,7 @@
 
     <!-- Names of the key handler classes -->
     <string-array name="config_deviceKeyHandlerClasses" translatable="false">
-        <item>io.github.miner7222.pen.PenKeyHandler</item>
+        <item>org.lineageos.pen.PenKeyHandler</item>
         <item>org.lineageos.lineageparts.gestures.KeyHandler</item>
     </string-array>
 
