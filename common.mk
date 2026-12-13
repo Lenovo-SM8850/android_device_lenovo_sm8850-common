@@ -632,10 +632,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml
 
 $(call soong_config_set_bool,lenovousb,dual_port,true)
-$(call soong_config_set,lenovousb,port0,port0)
-$(call soong_config_set,lenovousb,port1,port1)
-$(call soong_config_set,lenovousb,typec_path,/sys/class/typec/)
-$(call soong_config_set,lenovousb,gadget_config_path,/config/usb_gadget/g1/configs/b.1/)
 
 # Vendor service manager
 PRODUCT_PACKAGES += \
