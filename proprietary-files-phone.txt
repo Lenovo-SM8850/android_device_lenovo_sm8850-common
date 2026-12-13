@@ -118,6 +118,7 @@ vendor/lib64/libqcrildatactl.so
 vendor/lib64/libqdi.so
 vendor/lib64/libqdp.so
 vendor/lib64/libqdpr.so
+vendor/lib64/libqmi.so
 vendor/lib64/librcc.so
 vendor/lib64/vendor.qti.ImsRtpService-V2-ndk.so
 vendor/lib64/vendor.qti.ImsRtpService-aidl-Impl.so
