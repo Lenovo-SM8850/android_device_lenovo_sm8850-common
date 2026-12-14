@@ -493,7 +493,7 @@ PRODUCT_PACKAGES += \
     BtHelperResOverlayCommon \
     FrameworksResOverlayCommon \
     FrameworksResTargetCommon \
-    LunarisDolbyResOverlayCommon \
+    LenovoDolbyResOverlayCommon \
     SettingsProviderResOverlayCommon \
     SettingsResOverlayCommon \
     SystemUIResOverlayCommon \
