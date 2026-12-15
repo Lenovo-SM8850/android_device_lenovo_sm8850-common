@@ -20,6 +20,14 @@
         <item>3</item>
     </string-array>
 
+    <string-array name="dolby_profile_icons">
+        <item>dynamic</item>
+        <item>movie</item>
+        <item>music</item>
+        <item>game</item>
+        <item>voice</item>
+    </string-array>
+
     <!-- Default app profiles, from system/etc/audioeffect_whitelist.xml of
          TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.116_ST_261126: music apps 2 (Music), video apps 1 (Movie). -->
     <string-array name="config_defaultAppProfiles">
