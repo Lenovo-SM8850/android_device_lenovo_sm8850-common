@@ -4,8 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import os
 from pathlib import Path
 import re
+import tempfile
 import xml.etree.ElementTree as ET
 
 from extract_utils.fixups_blob import (
@@ -20,6 +22,13 @@ from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
 )
+
+from extract_utils.tools import (
+    DEFAULT_PATCHELF_VERSION,
+    llvm_objdump_path,
+    patchelf_version_path_map,
+)
+from extract_utils.utils import run_cmd
 
 namespace_imports = [
     'device/lenovo/sm8850-common',
@@ -38,6 +47,77 @@ def lib_fixup_system_suffix(lib: str, partition: str) -> str:
 
 def lib_fixup_framework_suffix(lib: str, partition: str) -> str:
     return f'{lib}-system' if partition in ('system', 'system_ext') else lib
+
+
+# SurfaceComposerClient::Transaction imports of libwfdmmsrc_system.so routed to
+# libwfd_transaction_shim (device/lenovo/sm8850-common/compat/wfd_transaction_shim.cpp)
+wfd_transaction_symbols = [
+    (
+        '_ZN7android21SurfaceComposerClient11TransactionC1Ev',
+        'wfd_txn_ctor',
+    ),
+    (
+        '_ZN7android21SurfaceComposerClient11Transaction17setDisplaySurfaceERKNS_2spINS_7IBinderEEERKNS2_INS_7SurfaceEEE',
+        'wfd_txn_setDisplaySurface',
+    ),
+    (
+        '_ZN7android21SurfaceComposerClient11Transaction20setDisplayLayerStackERKNS_2spINS_7IBinderEEENS_2ui10LayerStackE',
+        'wfd_txn_setDisplayLayerStack',
+    ),
+    (
+        '_ZN7android21SurfaceComposerClient11Transaction20setDisplayProjectionERKNS_2spINS_7IBinderEEENS_2ui8RotationERKNS_4RectESB_',
+        'wfd_txn_setDisplayProjection',
+    ),
+    (
+        '_ZN7android21SurfaceComposerClient11Transaction5applyEbb',
+        'wfd_txn_apply',
+    ),
+]
+
+
+def replace_unique_signature(ctx, file, file_path, old, new, **kwargs):
+    path = Path(file_path)
+    data = path.read_bytes()
+    before, after = bytes.fromhex(old), bytes.fromhex(new)
+    if data.count(before) + data.count(after) != 1:
+        raise ValueError(f'{file.dst}: expected exactly one signature matching {old} or {new}')
+    if before in data:
+        path.write_bytes(data.replace(before, after))
+        data = path.read_bytes()
+    if before in data or data.count(after) != 1:
+        raise ValueError(f'{file.dst}: expected patched signature {new}')
+
+
+def rename_wfd_transaction_symbols(ctx, file, file_path, **kwargs):
+    def imports():
+        symbols = run_cmd([llvm_objdump_path, '-T', file_path])
+        return [line.split()[-1] for line in symbols.splitlines() if '*UND*' in line]
+
+    names = imports()
+    for old, new in wfd_transaction_symbols:
+        if names.count(old) + names.count(new) != 1:
+            raise ValueError(f'{file.dst}: expected exactly one import of {old} or {new}')
+    if all(new in names for _, new in wfd_transaction_symbols):
+        return
+    with tempfile.NamedTemporaryFile('w', delete=False) as name_map:
+        for old_sym, new_sym in wfd_transaction_symbols:
+            name_map.write(f'{old_sym} {new_sym}\n')
+    try:
+        run_cmd(
+            [
+                patchelf_version_path_map[DEFAULT_PATCHELF_VERSION],
+                '--rename-dynamic-symbols',
+                name_map.name,
+                file_path,
+            ]
+        )
+    finally:
+        os.unlink(name_map.name)
+
+    names = imports()
+    for old, new in wfd_transaction_symbols:
+        if old in names or names.count(new) != 1:
+            raise ValueError(f'{file.dst}: expected renamed import {new}')
 
 
 lib_fixups: lib_fixups_user_type = {
@@ -120,6 +200,25 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/c2.dolby.vision.sec.dec.so',
     ): blob_fixup()
         .add_needed('libcodec2_shim.so'),
+    # Grow the android::Surface allocation at 0x1c484 from 0x4a0 to 0x600: it is
+    # 0x508 in Android 17 QPR2, and our frameworks/native adds more fields. Also
+    # NOP the inlined 0x1f8 ~Transaction() call at 0x1c5d0, and route
+    # Transaction methods through libwfd_transaction_shim.so.
+    'system_ext/lib64/libwfdmmsrc_system.so': blob_fixup()
+        .call(
+            replace_unique_signature,
+            '34 0a 00 94 00 94 80 52 ea 06 00 94',
+            '34 0a 00 94 00 c0 80 52 ea 06 00 94',
+            need_tmp_dir=False,
+        )
+        .call(
+            replace_unique_signature,
+            'e0 43 00 91 79 00 00 94 f3 03 1f 2a',
+            'e0 43 00 91 1f 20 03 d5 f3 03 1f 2a',
+            need_tmp_dir=False,
+        )
+        .call(rename_wfd_transaction_symbols, need_tmp_dir=False)
+        .add_needed('libwfd_transaction_shim.so'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V6-cpp.so'),
     (

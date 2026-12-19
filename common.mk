@@ -212,6 +212,7 @@ PRODUCT_PACKAGES += \
     libcodec2_shim \
     libkeymaster_messages.vendor \
     libtinyxml2-v36 \
+    libwfd_transaction_shim \
     vendor.qti.hardware.camera.offlinecamera-V2-ndk.vendor
 
 # Cover
