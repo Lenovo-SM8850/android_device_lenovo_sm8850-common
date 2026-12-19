@@ -672,7 +672,6 @@ vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk.s
 vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk.so
 vendor/lib64/vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.flowaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.ka-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.lceaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
 vendor/lib64/vendor.qti.hardware.fm-V1-ndk.so
