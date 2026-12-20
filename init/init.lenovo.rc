@@ -109,6 +109,8 @@ on init && property:ro.boot.mode=charger
 
 
 on charger
+    # Charger mode skips late-init, leaving ueventd retrying missing firmware.
+    trigger firmware_mounts_complete
     start vendor.power_off_alarm
     write /sys/kernel/cnss/charger_mode 1
 
