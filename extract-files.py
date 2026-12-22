@@ -147,6 +147,8 @@ blob_fixups: blob_fixups_user_type = {
         .patch_file('blob-patches/libqcodec2_v4l2codec.py'),
     'vendor/etc/vintf/manifest/qms-saidl.xml': blob_fixup()
         .regex_replace(r'\s*<hal format="aidl">\s*<name>vendor\.qti\.data\.dmapconsent</name>\s*<version>2</version>\s*<fqname>IService/default</fqname>\s*</hal>', ''),
+    'vendor/etc/init/vendor.dolby.media.c2-service-vision.rc': blob_fixup()
+        .regex_replace('( +)class hal\\n', '\\g<0>\\1onrestart restart dvs-aidl-service\\n'),
     'vendor/etc/perf/perfboostsconfig.xml': blob_fixup()
         .call(enable_expensive_rendering, need_tmp_dir=False),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
