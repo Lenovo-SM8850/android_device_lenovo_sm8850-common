@@ -1,1 +1,2 @@
 user=_app seinfo=platform name=com.qualcomm.qti.poweroffalarm domain=vendor_poweroffalarm_app type=app_data_file levelFrom=all
+user=oem_2918 seinfo=platform name=vendor.qti.hardware.cacert.server type=app_data_file levelFrom=all
