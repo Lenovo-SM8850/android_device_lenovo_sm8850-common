@@ -309,6 +309,7 @@ PRODUCT_PACKAGES += \
     GameTuning \
     LenovoGameScene \
     io.github.miner7222.gameperf-service \
+    libtrigger-handler \
     vendor.qti.qspmhal-V1-ndk
 
 $(call inherit-product, vendor/qcom/gpudrivers/gpudrivers.mk)
