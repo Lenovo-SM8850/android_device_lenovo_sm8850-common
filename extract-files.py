@@ -120,11 +120,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libcodec2_shim.so'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
-    'vendor/etc/seccomp_policy/qsap_qapeservice.policy': blob_fixup()
-        .add_line_if_missing('lseek: 1'),
     (
         'vendor/bin/poweropt-service',
-        'vendor/bin/qsap_mpamsvc',
         'vendor/lib64/camera/components/com.qti.node.fd.so',
         'vendor/lib64/hw/camera.qcom.core.so',
         'vendor/lib64/libcamerapoweroptfeature.so',
