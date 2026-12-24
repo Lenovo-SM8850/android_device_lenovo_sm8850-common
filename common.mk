@@ -240,6 +240,8 @@ PRODUCT_PACKAGES += \
     init.qti.display_boot.rc \
     init.qti.display_boot.sh \
     libfilefinder \
+    libwfduibcinterface \
+    libwfduibcinterface_vendor \
     mapper.qti \
     ppd \
     vendor.qti.hardware.display.allocator-service \
