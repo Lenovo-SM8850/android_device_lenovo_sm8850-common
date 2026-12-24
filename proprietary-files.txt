@@ -331,8 +331,6 @@ vendor/lib64/libadreno_compiler_cl.so
 vendor/lib64/libadreno_utils.so
 vendor/lib64/libarcsoft_video_superportrait.so;DISABLE_CHECKELF
 vendor/lib64/libcneapiclient.so
-vendor/lib64/libconfigdb.so
-vendor/lib64/libdsutils.so
 vendor/lib64/libkcl.so
 vendor/lib64/libkernelmanager.so
 vendor/lib64/libllvm-glnext.so
@@ -485,7 +483,6 @@ vendor/firmware/haptic_rtp_silk.bin
 # Init
 vendor/etc/init/android.hardware.security.secretkeeper-service-qti.rc
 vendor/etc/init/avf_qcvm_manager.rc
-vendor/etc/init/dlsc.rc
 vendor/etc/init/init.qt-service.rc
 vendor/etc/init/init.qti.qcv.rc
 vendor/etc/init/init.spdaemon.rc
@@ -494,9 +491,7 @@ vendor/etc/init/ipacm-diag.rc
 vendor/etc/init/loc-launcher.rc
 vendor/etc/init/qms.rc
 vendor/etc/init/qwesd.rc
-vendor/etc/init/shsusrd.rc
 vendor/etc/init/snapdragon_services.rc
-vendor/etc/init/tlpd.rc
 vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/init/vendor.qti.hardware.alarm-service.rc
 vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc
@@ -580,16 +575,7 @@ vendor/lib64/libsv.so
 vendor/lib64/libsvswcpu.so
 
 # Modem
-vendor/etc/data/nicm_config.xml
-vendor/etc/data/tlpd_oem_config.xml
-vendor/etc/init/nicmd.rc
 vendor/etc/vintf/manifest/qspa/qspa-modem.xml
-vendor/lib64/libnicm.so
-vendor/lib64/libnicm_internal.so
-vendor/lib64/libnicm_modemproxy.so
-vendor/lib64/libnicm_netlink.so
-vendor/lib64/libnicm_recovery.so
-vendor/lib64/libnicm_utils.so
 vendor/lib64/vendor.qti.qccvndhal_aidl-V2-ndk.so
 
 # PD
@@ -856,9 +842,6 @@ vendor/lib64/libtestutils.so
 vendor/lib64/libtflite_fd.so
 vendor/lib64/libthreadutils.so
 vendor/lib64/libtinyxml2_1.so
-vendor/lib64/libtlpd.so
-vendor/lib64/libtlpd_internal.so
-vendor/lib64/libtlpd_logger.so
 vendor/lib64/libwfdcommonutils_proprietary.so
 vendor/lib64/libwfdconfigutils_proprietary.so
 vendor/lib64/libwfdhdcpcp.so
@@ -932,12 +915,7 @@ vendor/lib64/libqcc_sdk.so
 vendor/lib64/vendor.qti.qccvndhal_aidl-halimpl.so
 
 # QMI
-vendor/bin/qmipriod
-vendor/etc/init/qmipriod.debug.rc
-vendor/etc/init/qmipriod.rc
 vendor/lib64/libqmi_cci.so
-vendor/lib64/libqmi_client_helper.so
-vendor/lib64/libqmi_client_qmux.so
 vendor/lib64/libqmi_common_so.so
 vendor/lib64/libqmi_csi.so
 vendor/lib64/libqmi_encdec.so
@@ -970,7 +948,6 @@ vendor/lib64/libqti-qesdk-secure.so
 vendor/lib64/libspukeymint.so;DISABLE_DEPS
 vendor/lib64/libspukeymintdeviceutils.so
 vendor/lib64/libspukeymintutils.so
-vendor/lib64/libtlpd_crypto.so
 
 # Sensors
 vendor/etc/init/init.vendor.sensors.rc
@@ -1053,8 +1030,6 @@ vendor/etc/thermal-engine_sensor_0.conf
 vendor/lib64/libtrustedapploader.so
 
 # Vendor
-vendor/bin/dlsc
-vendor/bin/tlpd
 vendor/lib64/com.qualcomm.mcx.distortionmapper.so;DISABLE_DEPS
 vendor/lib64/libaidenoiser.so;DISABLE_DEPS
 vendor/lib64/libbitmlengine.so;DISABLE_DEPS
@@ -1070,7 +1045,6 @@ vendor/lib64/libproj_sot.so;DISABLE_DEPS
 vendor/lib64/libqti-appclassifier.so
 vendor/lib64/libqti-lllite.so
 vendor/lib64/libqti-sslite.so
-vendor/lib64/libtlpd_configmgr.so
 vendor/lib64/libubifocus.so;DISABLE_DEPS
 
 # Video
