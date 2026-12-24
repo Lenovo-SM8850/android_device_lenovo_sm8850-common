@@ -282,15 +282,12 @@ vendor/etc/vintf/manifest/android.hardware.gatekeeper-service-qti.xml
 system/lib64/vendor.qti.gnss-V8-cpp.so
 system_ext/bin/loc_sys_service
 system_ext/etc/init/loc_sys_service.rc
-vendor/bin/edgnss-daemon
 vendor/bin/hw/android.hardware.gnss-aidl-service-qti
 vendor/bin/loc_launcher
 vendor/etc/gnss_antenna_info.conf
 vendor/etc/gps.conf
 vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc
 vendor/etc/izat.conf
-vendor/etc/seccomp_policy/gnss@2.0-base.policy
-vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy
 vendor/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml
 vendor/etc/vintf/manifest/vendor.qti.gnss-service.xml
 vendor/lib64/hw/android.hardware.gnss-aidl-impl-qti.so
@@ -772,7 +769,6 @@ system_ext/lib64/libmmosal.so
 system_ext/lib64/libmmparser_lite.so
 system_ext/lib64/vendor.qti.hardware.cacertaidlservice-V1-ndk.so;MODULE_SUFFIX=-system
 vendor/app/CACertService/CACertService.apk
-vendor/bin/engine-service
 vendor/bin/hdcp1prov
 vendor/bin/hdcp2p2prov
 vendor/bin/hw/android.hardware.security.secretkeeper-service-qti
@@ -784,7 +780,6 @@ vendor/bin/qms
 vendor/bin/qsap_dcfd
 vendor/bin/qt-service
 vendor/bin/rmt_storage
-vendor/bin/slim_daemon
 vendor/bin/snapdragon_services
 vendor/bin/subsystem_ramdump
 vendor/bin/tftp_server
@@ -809,7 +804,6 @@ vendor/lib64/libbatching.so
 vendor/lib64/libbtnv.so
 vendor/lib64/libcacertclient.so
 vendor/lib64/libcdfw.so
-vendor/lib64/libcdfw_remote_api.so
 vendor/lib64/libcpion.so
 vendor/lib64/libdapparamstorage.so
 vendor/lib64/libdataitems.so
@@ -818,7 +812,6 @@ vendor/lib64/libdigital-dimming.so
 vendor/lib64/libdlbdsservice.so
 vendor/lib64/libdlbpreg.so
 vendor/lib64/libdsd2pcm.so
-vendor/lib64/libengineplugin.so
 vendor/lib64/libgame_enhance.so
 vendor/lib64/libgeofencing.so
 vendor/lib64/libgpt.so
@@ -876,7 +869,6 @@ vendor/lib64/libsensinghubapi.so
 vendor/lib64/libsensinghubsession.so
 vendor/lib64/libsfeShiftExtrapolation.so
 vendor/lib64/libskewknob.so
-vendor/lib64/libslimclient.so
 vendor/lib64/libsoc_helper.so
 vendor/lib64/libspl.so
 vendor/lib64/libsv_common.so
@@ -1163,7 +1155,6 @@ vendor/lib64/libwfdsourcesession_proprietary.so
 
 # WLAN
 vendor/etc/init/init.vendor.wlan.rc
-vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy
 vendor/etc/wifi/AE_0_model.tflite
 vendor/etc/wifi/AE_1_model.tflite
 vendor/etc/wifi/AE_2_model.tflite
