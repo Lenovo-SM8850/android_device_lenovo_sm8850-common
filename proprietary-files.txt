@@ -505,7 +505,6 @@ vendor/etc/init/snapdragon_services.rc
 vendor/etc/init/tlpd.rc
 vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/init/vendor.qti.hardware.alarm-service.rc
-vendor/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc
 vendor/etc/init/vendor.qti.rmt_storage.rc
 vendor/etc/init/vendor.qti.smp2p.rc
@@ -655,13 +654,11 @@ vendor/etc/seccomp_policy/qsap_dcfd.policy
 vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy
 vendor/etc/seccomp_policy/wfdhdcphalservice.policy
 vendor/etc/seccomp_policy/wfdvndservice.policy
-vendor/etc/ssg/tz_whitelist.json
 vendor/etc/sv/mldfs/mldfs_dyn.dat
 vendor/etc/sysconfig/cacert-oem-defined-uids.xml
 vendor/etc/wfdconfig.xml
 
 # Platform HAL interfaces
-vendor/bin/hw/vendor.qti.hardware.minkipcbinder@1.0-service
 vendor/lib64/vendor.qti.data.factoryservice-V2-ndk.so
 vendor/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.diaghal-V1-ndk.so
@@ -677,7 +674,6 @@ vendor/lib64/vendor.qti.hardware.dsp@1.0.so
 vendor/lib64/vendor.qti.hardware.fm-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.hexlp-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.hexlp-V2-ndk.so
-vendor/lib64/vendor.qti.hardware.minkipcbinder-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.qasr-V3-ndk.so
 vendor/lib64/vendor.qti.latencyaidlservice-V1-ndk.so
 vendor/lib64/vendor.qti.qesdhal@1.0.so
@@ -837,7 +833,6 @@ vendor/lib64/liblowi_client.so
 vendor/lib64/liblowi_common.so
 vendor/lib64/libmdmdetect.so
 vendor/lib64/libmemutils.so
-vendor/lib64/libminkipcbinder_vendor.so
 vendor/lib64/libmmosal_vendor.so
 vendor/lib64/libmmrtpdecoder_vendor.so
 vendor/lib64/libmmrtpencoder_vendor.so
@@ -861,7 +856,6 @@ vendor/lib64/libqesdk_manager.so
 vendor/lib64/libqesdoem_query_sys.so
 vendor/lib64/libqisl.so
 vendor/lib64/libqlmclient_dyn.so
-vendor/lib64/libqms.so
 vendor/lib64/libqrtrclient.so
 vendor/lib64/libqsocket.so
 vendor/lib64/libqspm-mem-utils-vendor.so
@@ -871,7 +865,6 @@ vendor/lib64/libqti-qape-engine.so
 vendor/lib64/libqti-s3tf.so
 vendor/lib64/libqti-scenariod.so
 vendor/lib64/libqti-util.so
-vendor/lib64/libqti-utils.so
 vendor/lib64/librcmask.so
 vendor/lib64/libscveCommon.so
 vendor/lib64/libscveCommon_stub.so
@@ -882,7 +875,6 @@ vendor/lib64/libseclog.so
 vendor/lib64/libsensinghubapi.so
 vendor/lib64/libsensinghubsession.so
 vendor/lib64/libsfeShiftExtrapolation.so
-vendor/lib64/libsi.so
 vendor/lib64/libskewknob.so
 vendor/lib64/libslimclient.so
 vendor/lib64/libsoc_helper.so
@@ -945,7 +937,6 @@ vendor/etc/vintf/manifest/snapdragon_services.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.hexlp-service.xml
-vendor/etc/vintf/manifest/vendor.qti.hardware.minkipcbinder-service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml
 vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml
 
