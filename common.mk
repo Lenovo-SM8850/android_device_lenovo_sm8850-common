@@ -174,7 +174,8 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio@2.0-impl \
     lib_bt_aptx \
     lib_bt_ble \
-    lib_bt_bundle
+    lib_bt_bundle \
+    libsoc_helper
 
 # Boot control
 PRODUCT_PACKAGES += \

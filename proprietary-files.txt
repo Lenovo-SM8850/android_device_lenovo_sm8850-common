@@ -820,7 +820,6 @@ vendor/lib64/libsensinghubapi.so
 vendor/lib64/libsensinghubsession.so
 vendor/lib64/libsfeShiftExtrapolation.so
 vendor/lib64/libskewknob.so
-vendor/lib64/libsoc_helper.so
 vendor/lib64/libspl.so
 vendor/lib64/libsv_common.so
 vendor/lib64/libsynx.so
