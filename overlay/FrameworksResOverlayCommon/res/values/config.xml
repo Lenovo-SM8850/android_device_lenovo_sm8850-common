@@ -88,10 +88,7 @@
     <!-- Synkaeon -->
     <bool name="config_powerOffAlarmEnabled">true</bool>
 
-    <!-- Hub mode starts only after the user turns it on; the other defaults suit
-         cable charging without a wireless charger or dock. -->
-    <integer name="config_whenToStartHubModeDefault">0</integer>
-    <bool name="config_onlyShowGlanceableHubWhenWirelessChargingDefault">false</bool>
+    <!-- Suits cable charging without a wireless charger or dock. -->
     <bool name="config_supportDreamWirelessChargingRestriction">false</bool>
     <!-- The Dolby app follows the playing app through notifications for per-app profiles.
          This replaces the Pixel config overlays' list, so it keeps their packages too: the
