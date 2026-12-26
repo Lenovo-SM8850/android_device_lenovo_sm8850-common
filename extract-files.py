@@ -200,6 +200,14 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/c2.dolby.vision.sec.dec.so',
     ): blob_fixup()
         .add_needed('libcodec2_shim.so'),
+    # VTPlayer::setFarEndSurface allocates a Surface at 0x1ef54.
+    'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
+        .call(
+            replace_unique_signature,
+            'd5 2f 87 d2 00 94 80 52 75 1c a0 f2 55 89 c6 f2 f5 45 f4 f2 b5 0c 00 94',
+            'd5 2f 87 d2 00 c0 80 52 75 1c a0 f2 55 89 c6 f2 f5 45 f4 f2 b5 0c 00 94',
+            need_tmp_dir=False,
+        ),
     # Grow the android::Surface allocation at 0x1c484 from 0x4a0 to 0x600: it is
     # 0x508 in Android 17 QPR2, and our frameworks/native adds more fields. Also
     # NOP the inlined 0x1f8 ~Transaction() call at 0x1c5d0, and route
