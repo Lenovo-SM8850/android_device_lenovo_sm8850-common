@@ -50,9 +50,6 @@ BOARD_BOOT_HEADER_VERSION := 4
 BOARD_RAMDISK_USE_LZ4 := true
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
-# Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := canoe
-
 # DTB
 # Header v4: the dtb goes to vendor_boot; boot.img has no dtb.
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
