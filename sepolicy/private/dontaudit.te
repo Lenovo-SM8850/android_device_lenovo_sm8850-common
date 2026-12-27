@@ -19,3 +19,6 @@ dontaudit system_server vndbinder_device:chr_file write;
 
 # krfcommd (in-kernel Bluetooth RFCOMM)
 dontaudit kernel self:capability net_bind_service;
+
+# Processes whose Surface reads the GPP properties
+dontaudit { cameraserver mediacodeclist_generator } vendor_sys_gpp_prop:file r_file_perms;
