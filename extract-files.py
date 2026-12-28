@@ -257,6 +257,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('( +)class hal\\n', '\\g<0>\\1onrestart restart dvs-aidl-service\\n'),
     'vendor/etc/perf/perfboostsconfig.xml': blob_fixup()
         .call(enable_expensive_rendering, need_tmp_dir=False),
+    'vendor/etc/seccomp_policy/qms.policy': blob_fixup()
+        .add_line_if_missing('execveat: 1'),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
         .add_line_if_missing('clock_gettime: 1')
         .add_line_if_missing('lseek: 1'),
