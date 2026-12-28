@@ -4,10 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-import os
 from pathlib import Path
 import re
-import tempfile
 import xml.etree.ElementTree as ET
 
 from extract_utils.fixups_blob import (
@@ -24,9 +22,7 @@ from extract_utils.main import (
 )
 
 from extract_utils.tools import (
-    DEFAULT_PATCHELF_VERSION,
     llvm_objdump_path,
-    patchelf_version_path_map,
 )
 from extract_utils.utils import run_cmd
 
@@ -89,35 +85,28 @@ def replace_unique_signature(ctx, file, file_path, old, new, **kwargs):
 
 
 def rename_wfd_transaction_symbols(ctx, file, file_path, **kwargs):
-    def imports():
+    def dynamic_symbols():
         symbols = run_cmd([llvm_objdump_path, '-T', file_path])
-        return [line.split()[-1] for line in symbols.splitlines() if '*UND*' in line]
+        return [line.split()[-1] for line in symbols.splitlines() if '\t' in line]
 
-    names = imports()
-    for old, new in wfd_transaction_symbols:
-        if names.count(old) + names.count(new) != 1:
-            raise ValueError(f'{file.dst}: expected exactly one import of {old} or {new}')
-    if all(new in names for _, new in wfd_transaction_symbols):
+    names = dynamic_symbols()
+    if all(names.count(new) == 1 and old not in names for old, new in wfd_transaction_symbols):
         return
-    with tempfile.NamedTemporaryFile('w', delete=False) as name_map:
-        for old_sym, new_sym in wfd_transaction_symbols:
-            name_map.write(f'{old_sym} {new_sym}\n')
-    try:
-        run_cmd(
-            [
-                patchelf_version_path_map[DEFAULT_PATCHELF_VERSION],
-                '--rename-dynamic-symbols',
-                name_map.name,
-                file_path,
-            ]
-        )
-    finally:
-        os.unlink(name_map.name)
 
-    names = imports()
+    # patchelf --rename-dynamic-symbols sorts .dynsym without updating the symbol
+    # indices in packed ANDROID_RELA relocations. Rename in .dynstr instead.
+    path = Path(file_path)
+    data = path.read_bytes()
     for old, new in wfd_transaction_symbols:
-        if old in names or names.count(new) != 1:
-            raise ValueError(f'{file.dst}: expected renamed import {new}')
+        before = b'\0' + old.encode() + b'\0'
+        if names.count(old) != 1 or new in names or data.count(before) != 1:
+            raise ValueError(f'{file.dst}: expected exactly one import of {old}')
+        data = data.replace(before, b'\0' + new.encode().ljust(len(old), b'\0') + b'\0')
+    path.write_bytes(data)
+
+    renames = dict(wfd_transaction_symbols)
+    if dynamic_symbols() != [renames.get(name, name) for name in names]:
+        raise ValueError(f'{file.dst}: unexpected dynamic symbols after rename')
 
 
 lib_fixups: lib_fixups_user_type = {
