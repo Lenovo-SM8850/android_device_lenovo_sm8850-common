@@ -317,6 +317,7 @@ vendor/lib64/hw/vulkan.adreno.so
 vendor/lib64/libOpenCL.so
 vendor/lib64/libOpenCL_adreno.so
 vendor/lib64/libgpudataproducer.so
+vendor/lib64/libhmegpu.bin
 
 # Graphics (Adreno)
 vendor/lib64/egl/eglSubDriverAndroid.so
