@@ -72,7 +72,7 @@ BOARD_MKBOOTIMG_ARGS += --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 \
     --tags_offset 0x00000100 --dtb_offset 0x01f00000
 BOARD_KERNEL_CMDLINE := video=vfb:640x400,bpp=32,memsize=3072000 nosoftlockup \
     console=ttynull qcom_geni_serial.con_enabled=0 \
-    sched_proxy_exec=0
+    sched_proxy_exec=0 binder.impl=rust
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
     androidboot.memcg=1 \
