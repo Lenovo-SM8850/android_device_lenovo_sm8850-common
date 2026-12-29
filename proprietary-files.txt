@@ -96,7 +96,6 @@ vendor/etc/sensors/config/qsh_camera_s5kjn5_3_actuator.json
 vendor/etc/vintf/manifest/vendor.qti.camera.aon-impl.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
-vendor/firmware/CAMERA_ICP_170.elf
 vendor/lib64/camera/bitmlconfig.bin
 vendor/lib64/camera/camxfl115indices.bin
 vendor/lib64/camera/camxfl300v1indices.bin
@@ -779,7 +778,6 @@ vendor/lib64/libmmrtpencoder_vendor.so
 vendor/lib64/libmpbase.so
 vendor/lib64/libnspextensioncopyservice.so
 vendor/lib64/libnspextensiongenericqnnservice.so
-vendor/lib64/libnspextensionsuperresolutionservice.so
 vendor/lib64/libnspframework.so
 vendor/lib64/liboischannel.so
 vendor/lib64/libopencv.so
@@ -989,7 +987,6 @@ vendor/lib64/libthermalclient.so
 vendor/etc/perf/avcsysnodesconfigs.xml
 vendor/etc/perf/commonresourceconfigs.xml
 vendor/etc/perf/commonsysnodesconfigs.xml
-vendor/etc/perf/pinnerconfigstore.xml
 vendor/etc/perf/qapegameconfig.txt
 vendor/etc/perf/targetresourceconfigs.xml
 vendor/etc/perf/targetsysnodesconfigs.xml
