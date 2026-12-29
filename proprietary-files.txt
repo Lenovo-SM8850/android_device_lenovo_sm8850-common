@@ -43,7 +43,6 @@ vendor/lib64/libcapiv2udk7vendor.so
 vendor/lib64/libcapiv2uvvendor.so
 vendor/lib64/libcodec2_soft_ac4dec.so
 vendor/lib64/libcodec2_soft_ddpdec.so
-vendor/lib64/libdev_bt.so
 vendor/lib64/libdev_speaker.so
 vendor/lib64/libgsl.so
 vendor/lib64/liblistensoundmodel2vendor.so
@@ -58,10 +57,6 @@ vendor/lib64/libqc2audio_swaudiocodec.so
 vendor/lib64/libqc2audio_utils.so
 vendor/lib64/libqtigefar.so;DISABLE_DEPS
 vendor/lib64/libsession_ar.so
-vendor/lib64/libsession_compress.so
-vendor/lib64/libsession_pcm.so
-vendor/lib64/libsession_pcm_config.so
-vendor/lib64/libsession_voice.so
 vendor/lib64/libstream_pcm.so
 vendor/lib64/soundfx/libdlbvolaidl.so;DISABLE_DEPS
 vendor/lib64/vendor.qti.hardware.ListenSoundModelAidl-V2-ndk.so

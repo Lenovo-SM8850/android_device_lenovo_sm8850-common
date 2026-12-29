@@ -69,6 +69,7 @@ PRODUCT_PACKAGES += \
     libaudioplatformconverter.qti \
     libbatterylistener \
     libbundleaidl \
+    libdev_bt \
     libdev_display \
     libdev_dummy \
     libdev_ec_ref \
@@ -101,6 +102,12 @@ PRODUCT_PACKAGES += \
     libqcomvoiceprocessing \
     libreverbaidl \
     libsession_agm \
+    libsession_compress \
+    libsession_compress_config \
+    libsession_pcm \
+    libsession_pcm_config \
+    libsession_voice \
+    libsession_voice_config \
     libsoundtriggerhal.qti \
     libstream_acd \
     libstream_asr \
@@ -156,10 +163,12 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.pro.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.pro.xml \
     frameworks/native/data/etc/android.software.midi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.midi.xml
 
-$(call soong_config_set,qtiaudio,extra_device_virtuals,4)
+$(call soong_config_set_bool,qtiaudio,custom_speaker_degree,true)
 # Stock PAL has no extra output devices, so its input devices start at 28.
 $(call soong_config_set,qtiaudio,extra_in_devices,1)
+$(call soong_config_set_bool,qtiaudio,no_is_rat_disabled,true)
 $(call soong_config_set_bool,qtiaudio,no_stream_mixer_event_callback,true)
+$(call soong_config_set_bool,qtiaudio,signed_payload_tag,true)
 # Stock SpeakerProtection is 8 bytes larger than the source declaration.
 $(call soong_config_set,qtiaudio,speaker_protection_extra_tail_bytes,8)
 
