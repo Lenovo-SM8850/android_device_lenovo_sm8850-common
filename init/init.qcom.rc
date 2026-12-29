@@ -734,10 +734,6 @@ service bugreport /system/bin/dumpstate -d -p -B -z -o /data/user_de/0/com.andro
 on property:vendor.opengles.version=*
     setprop ro.opengles.version ${vendor.opengles.version}
 
-#Set gpu available frequencies property
-on property:vendor.gpu.available_frequencies=*
-    setprop ro.vendor.gpu.available_frequencies ${vendor.gpu.available_frequencies}
-
 # Request MTE asymm mode if properties are supported
 on property:arm64.memtag.bootctl=* && property:ro.arm64.memtag.bootctl_supported=1
     wait_for_prop arm64.memtag.bootctl_loaded 1
