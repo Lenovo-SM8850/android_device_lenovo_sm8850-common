@@ -37,7 +37,6 @@ import /vendor/etc/init/hw/init.qti.kernel.rc
 
 on early-init
     setprop ro.boot.hardware.revision ${ro.boot.hwboardid}
-    write /proc/sys/kernel/printk_devkmsg ratelimited
 
 on init
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
