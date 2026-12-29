@@ -207,7 +207,6 @@ vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 
 # Dolby codec configuration
 system/lib64/libdolbyeffect.so
-system/lib64/libdolbyui.so;MODULE_SUFFIX=-system
 vendor/bin/hw/dvs-aidl-service
 vendor/etc/init/dvs-aidl-service.rc
 vendor/etc/init/vendor.dolby.media.c2-service-vision.rc
@@ -224,7 +223,6 @@ vendor/lib64/libdolbydecoderprocessor.so
 vendor/lib64/libdolbyeglcore.so
 vendor/lib64/libdolbyottcameracontrol.so
 vendor/lib64/libdolbyproxyandroid.so
-vendor/lib64/libdolbyui.so
 
 # DSP modules
 vendor/lib64/rfs/dsp/libDLDPP_skel.so

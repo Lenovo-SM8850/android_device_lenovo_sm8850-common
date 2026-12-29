@@ -127,8 +127,6 @@ lib_fixups: lib_fixups_user_type = {
         lib_fixup_system_suffix,
     'vendor.qti.imsrtpservice@3.1':
         lib_fixup_system_suffix,
-    'libdolbyui':
-        lambda lib, partition: f'{lib}-system' if partition == 'system' else lib,
     'libdolbyproxyandroid':
         lambda lib, partition: f'{lib}-system' if partition == 'system' else lib,
     'vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk':
@@ -179,11 +177,6 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/WfdService.patch'),
     'system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml': blob_fixup()
         .regex_replace('<privapp-permissions package="(?:org.codeaurora.dialer|com.android.mms)">[\\s\\S]*?</privapp-permissions>', ''),
-    (
-        'system/lib64/libdolbyui.so',
-        'vendor/lib64/libdolbyui.so',
-    ): blob_fixup()
-        .replace_needed('android.hardware.graphics.common-V6-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     (
         'vendor/lib64/c2.dolby.vision.dec.so',
         'vendor/lib64/c2.dolby.vision.sec.dec.so',
