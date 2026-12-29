@@ -816,7 +816,6 @@ vendor/lib64/libsv_common.so
 vendor/lib64/libsynx.so
 vendor/lib64/libsys_info_cache.so
 vendor/lib64/libtaautoload.so
-vendor/lib64/libtensorflowlite_c_qcom.so
 vendor/lib64/libtestutils.so
 vendor/lib64/libtflite_fd.so
 vendor/lib64/libthreadutils.so
@@ -1066,25 +1065,6 @@ vendor/lib64/libwfdcodecv4l2_proprietary.so
 vendor/lib64/libwfdsourcesession_proprietary.so
 
 # WLAN
-vendor/etc/init/init.vendor.wlan.rc
-vendor/etc/wifi/AE_0_model.tflite
-vendor/etc/wifi/AE_1_model.tflite
-vendor/etc/wifi/AE_2_model.tflite
-vendor/etc/wifi/AE_3_model.tflite
-vendor/etc/wifi/AE_8_model.tflite
-vendor/etc/wifi/AE_9_model.tflite
-vendor/etc/wifi/CNN_2G_20MHz_EVM.tflite
-vendor/etc/wifi/CNN_2G_20MHz_MM.tflite
-vendor/etc/wifi/CNN_5G_160MHz_EVM.tflite
-vendor/etc/wifi/CNN_5G_160MHz_MM.tflite
-vendor/etc/wifi/CNN_5G_20MHz_EVM.tflite
-vendor/etc/wifi/CNN_5G_20MHz_MM.tflite
-vendor/etc/wifi/CNN_6G_160MHz_EVM.tflite
-vendor/etc/wifi/CNN_6G_160MHz_MM.tflite
-vendor/etc/wifi/CNN_6G_20MHz_EVM.tflite
-vendor/etc/wifi/CNN_6G_20MHz_MM.tflite
-vendor/etc/wifi/CNN_6G_320MHz_EVM.tflite
-vendor/etc/wifi/CNN_6G_320MHz_MM.tflite
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/etc/xtwifi.conf
