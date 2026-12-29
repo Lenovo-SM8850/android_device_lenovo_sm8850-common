@@ -10,3 +10,16 @@ index 4c5ea95..a72e25d 100644
          <activity android:exported="true" android:name=".WfdService$PermissionRequestActivity" android:permission="com.qualcomm.permission.wfd.QC_WFD" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
      </application>
  </manifest>
+diff --git a/res/values/strings.xml b/res/values/strings.xml
+--- a/res/values/strings.xml
++++ b/res/values/strings.xml
+@@ -1,7 +1,7 @@
+ <?xml version="1.0" encoding="utf-8"?>
+ <resources>
+-    <string name="app_name">Wfd Service</string>
+-    <string name="channel_name">WFD Service</string>
++    <string name="app_name">Wireless Display</string>
++    <string name="channel_name">Wireless Display Service</string>
+     <string name="notif_text">Screen Mirroring is on</string>
+     <string name="notif_title">Wireless Display</string>
+     <string name="perm_desc">Access Qualcomm Wi-Fi Display Stack APIs</string>
