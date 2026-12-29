@@ -31,6 +31,7 @@ vendor.qc2audio.suspend.enabled=true
 
 # Bluetooth
 bluetooth.core.le_audio.codec_extension_aidl.enabled=true
+log.tag.vendor.qti.bluetooth@1.0-ibs_handler=W
 persist.bluetooth.a2dp_offload.cap=sbc-aac-aptx-aptxhd-ldac
 persist.bluetooth.a2dp_offload.disabled=false
 persist.sys.fflag.override.settings_bluetooth_hearing_aid=true
@@ -95,6 +96,7 @@ vendor.gralloc.enable_logs=0
 vendor.gralloc.enable_snapalloc=1
 
 # Dolby
+log.tag.DolbyVisionAIDLService=I
 ro.vendor.dolby.dax.version=DAX3_3.14.0.10_r1
 
 # DRM
