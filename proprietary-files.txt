@@ -951,9 +951,7 @@ vendor/etc/sensors/config/kaanapali_lps22df_0.json
 vendor/etc/sensors/config/kaanapali_power_0.json
 vendor/etc/sensors/config/kaanapali_qrd_default_sensors.json
 vendor/etc/sensors/config/kaanapali_qrd_lsm6dsv_0.json
-vendor/etc/sensors/config/kaanapali_qrd_mmc56x3x_0.json
 vendor/etc/sensors/config/kaanapali_qrd_tmd3765_0.json
-vendor/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json
 vendor/etc/sensors/config/kaanapali_qsh_ble_0.json
 vendor/etc/sensors/config/qsh_ble.json
 vendor/etc/sensors/config/sns_amd.json
