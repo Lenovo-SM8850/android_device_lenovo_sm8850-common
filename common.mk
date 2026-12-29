@@ -319,6 +319,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service-spu-qti
 
 # Google services
+TARGET_INCLUDE_MOSEY := true
 WITH_GMS := true
 
 # GPS
