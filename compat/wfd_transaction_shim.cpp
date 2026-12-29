@@ -18,6 +18,7 @@
 
 #define LOG_TAG "wfd_txn_shim"
 
+#include <gui/Surface.h>
 #include <gui/SurfaceComposerClient.h>
 #include <log/log.h>
 #include <ui/LayerStack.h>
@@ -49,6 +50,9 @@ struct WfdTxnProxy {
 };
 
 static_assert(sizeof(WfdTxnProxy) <= 0x1f8, "WfdTxnProxy must fit inside caller 0x1f8 slot");
+
+// extract-files.py grows the WFD and IMS Surface allocations to this size.
+static_assert(sizeof(android::Surface) <= 0x600, "Surface must fit inside the 0x600 allocation");
 
 SurfaceComposerClient::Transaction* unwrap(void* raw, const char* fn) {
     if (!raw) {
