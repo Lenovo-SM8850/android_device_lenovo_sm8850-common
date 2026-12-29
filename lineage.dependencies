@@ -10,16 +10,16 @@
   {
     "repository": "android_kernel_lenovo_sm8850",
     "target_path": "kernel/platform/kernel-6.12/vendor/lenovo/sm8850",
-    "branch": "lineage-24.0"
+    "branch": "lineage-24.2"
   },
   {
     "repository": "android_kernel_lenovo_sm8850-devicetrees",
     "target_path": "kernel/platform/kernel-6.12/vendor/lenovo/sm8850-devicetrees",
-    "branch": "lineage-24.0"
+    "branch": "lineage-24.2"
   },
   {
     "repository": "android_kernel_lenovo_sm8850-modules",
     "target_path": "kernel/platform/kernel-6.12/vendor/lenovo/sm8850-modules",
-    "branch": "lineage-24.0"
+    "branch": "lineage-24.2"
   }
 ]
