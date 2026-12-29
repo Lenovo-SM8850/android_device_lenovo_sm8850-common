@@ -115,8 +115,6 @@ lib_fixups: lib_fixups_user_type = {
         lambda lib, partition: f'{lib}_system' if partition in ('system', 'system_ext', 'product') else lib,
     'vendor.qti.hardware.perf2-V1-ndk':
         lib_fixup_framework_suffix,
-    'vendor.qti.hardware.cacertaidlservice-V1-ndk':
-        lib_fixup_system_suffix,
     'vendor.qti.ImsRtpService-V2-ndk':
         lib_fixup_system_suffix,
     'vendor.qti.diaghal-V1-ndk':
