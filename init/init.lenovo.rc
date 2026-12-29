@@ -92,14 +92,6 @@ on property:vendor.lenovocamera.packagename.cts=*
     setprop vendor.camera.packagename.cts ${vendor.lenovocamera.packagename.cts}
 
 
-on property:persist.lenovo.camera.superportraitvideo.enable=*
-    setprop persist.odm.camera.superportraitvideo.enable ${persist.lenovo.camera.superportraitvideo.enable}
-
-
-on property:persist.lenovo.camera.superportraitvideo.level=*
-    setprop persist.odm.camera.superportraitvideo.level ${persist.lenovo.camera.superportraitvideo.level}
-
-
 on property:vendor.display.lcd_density=560
     setprop dalvik.vm.heapgrowthlimit 256m
 
