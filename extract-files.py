@@ -175,6 +175,8 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/WfdService.patch'),
     'system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml': blob_fixup()
         .regex_replace('<privapp-permissions package="(?:org.codeaurora.dialer|com.android.mms)">[\\s\\S]*?</privapp-permissions>', ''),
+    'system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml': blob_fixup()
+        .regex_replace(r'\n    <library name="vendor\.qti\.ims\.(?:factory-V2\.[01]|rcs(?:sip|uce)-V1\.[01])-java"\s*file="[^"]*"/>', ''),
     (
         'vendor/lib64/c2.dolby.vision.dec.so',
         'vendor/lib64/c2.dolby.vision.sec.dec.so',
