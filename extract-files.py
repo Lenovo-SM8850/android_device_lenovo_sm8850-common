@@ -6,7 +6,6 @@
 
 from pathlib import Path
 import re
-import xml.etree.ElementTree as ET
 
 from extract_utils.fixups_blob import (
     blob_fixup,
@@ -134,29 +133,6 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 
-def enable_expensive_rendering(ctx, file, file_path, **kwargs):
-    path = Path(file_path)
-    data = path.read_bytes()
-    end = b'    </PerfBoost>'
-    sections = ET.fromstring(data).findall('PerfBoost')
-    if len(sections) != 1 or data.count(end) != 1:
-        raise ValueError(f'{file.dst}: expected one PerfBoost section')
-    if any(int(config.get('Id', '0'), 0) == 0x10A5 for config in sections[0].findall('Config')):
-        raise ValueError(f'{file.dst}: 0x10A5 is already defined')
-
-    newline = b'\r\n' if b'\r\n' in data else b'\n'
-    hint = newline.join((
-        b'',
-        b'        <!-- Expensive Rendering -->',
-        b'        <!-- GPU - min clock 342 MHz -->',
-        b'        <Config',
-        b'            Id="0x000010A5" Enable="true" Timeout="0" Target="canoe"',
-        b'            Resources="0x42830000, 342" />',
-        end,
-    ))
-    path.write_bytes(data.replace(end, hint))
-
-
 def enable_ull_scan_requests(ctx, file, file_path, **kwargs):
     path = Path(file_path)
     data = path.read_bytes()
@@ -237,8 +213,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'\s*<hal format="aidl">\s*<name>vendor\.qti\.data\.dmapconsent</name>\s*<version>2</version>\s*<fqname>IService/default</fqname>\s*</hal>', ''),
     'vendor/etc/init/vendor.dolby.media.c2-service-vision.rc': blob_fixup()
         .regex_replace('( +)class hal\\n', '\\g<0>\\1onrestart restart dvs-aidl-service\\n'),
-    'vendor/etc/perf/perfboostsconfig.xml': blob_fixup()
-        .call(enable_expensive_rendering, need_tmp_dir=False),
     'vendor/etc/seccomp_policy/qms.policy': blob_fixup()
         .add_line_if_missing('execveat: 1'),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
