@@ -25,6 +25,13 @@ void OverrideProperty(const std::string& name, const std::string& value) {
 }  // anonymous namespace
 
 void vendor_load_properties() {
+    const std::string name = GetProperty("ro.product.name", "");
+    if (!name.empty()) {
+        for (const auto* partition : {"odm", "product", "system", "system_ext", "vendor"}) {
+            OverrideProperty(std::string("ro.product.") + partition + ".name", name);
+        }
+    }
+
     // The blobs are from Android 16.
     for (const auto* partition : {"odm", "system_dlkm", "vendor", "vendor_dlkm"}) {
         const std::string version = std::string("ro.") + partition + ".build.version.";
