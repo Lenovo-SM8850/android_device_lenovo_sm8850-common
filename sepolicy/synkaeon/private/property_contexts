@@ -1,3 +1,4 @@
+ro.build.version.incremental_for_gms u:object_r:build_prop:s0 exact string
 sys.lenovo.memc. u:object_r:lenovo_memc_prop:s0 prefix bool
 sys.lenovo.video_motion.uid. u:object_r:lenovo_memc_uid_prop:s0 prefix bool
 ro.surface_flinger.bypass_composer_luts u:object_r:surfaceflinger_prop:s0 exact bool
