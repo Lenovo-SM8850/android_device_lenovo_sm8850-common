@@ -33,4 +33,10 @@ void vendor_load_properties() {
         OverrideProperty(version + "sdk", "36");
     }
     OverrideProperty("ro.board.api_level", "202504");
+
+    // The product partition can't override its own property in build.prop.
+    const std::string incremental = GetProperty("ro.system.build.version.incremental", "");
+    if (!incremental.empty()) {
+        OverrideProperty("ro.product.build.version.incremental", incremental);
+    }
 }
