@@ -34,5 +34,8 @@ bluetooth.profile.opp.enabled=true
 bluetooth.profile.pbap.server.enabled=true
 bluetooth.profile.vcp.controller.enabled=true
 
+# GMS
+ro.com.google.gmsversion=17_202608
+
 # Setup wizard
 ro.setupwizard.rotation_locked=false
