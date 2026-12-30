@@ -1061,3 +1061,6 @@ vendor/etc/xtwifi.conf
 vendor/lib64/liblowi_wifihal.so
 vendor/lib64/libwifiobserver.so
 vendor/lib64/libxpan_wifi_hal.so
+
+# WLAN firmware - from m3q (BP2A.250605.031.A3.S948NKSS7BZL5)
+vendor/firmware/peach/amss20.bin|5eded1646b02a275057e8f709c383ce824c8d528
