@@ -388,6 +388,8 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     ueventd.qcom.rc
 
+$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):libinit_lenovo)
+
 # Input
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_612b.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_17ef_Product_612b.idc \
