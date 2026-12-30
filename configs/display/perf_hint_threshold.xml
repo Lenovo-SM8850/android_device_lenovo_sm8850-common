@@ -11,6 +11,7 @@ SPDX-License-Identifier: BSD-3-Clause-Clear
       <Device version="1">
         <FpsThresholdMap fps="120" PerfHintThreshold="8"/>
         <FpsThresholdMap fps="144" PerfHintThreshold="6"/>
+        <FpsThresholdMap fps="165" PerfHintThreshold="6"/>
         <FpsThresholdMap fps="180" PerfHintThreshold="8"/>
         <FpsThresholdMap fps="240" PerfHintThreshold="4"/>
       </Device>
